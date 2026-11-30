@@ -1,0 +1,96 @@
+{"item_id": "s0385-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-seed", "label": "A", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "'largest inland city in the Australian Territory' slightly garbled"}
+{"item_id": "s0385-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "cites [3] for 1913; irrelevant government-branches sentence"}
+{"item_id": "s0385-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-seed", "label": "D", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": true, "note": "never names Canberra; invents 'Australian Central Region'"}
+{"item_id": "s0385-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good; [2] cited for compromise claim it lacks"}
+{"item_id": "s0385-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0385-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0385-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "Melbourne/Sydney and 150km fact is in [3], not [1][4]"}
+{"item_id": "s0415-gen", "label": "A", "faithfulness": 3, "citation_accuracy": 3, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "invents 'not a separate character but a group of actors'"}
+{"item_id": "s0415-gen", "label": "B", "faithfulness": 3, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "'moral insights' invented; theatre's role from [3] misattributed to chorus"}
+{"item_id": "s0415-gen", "label": "C", "faithfulness": 3, "citation_accuracy": 4, "completeness": 4, "richness": 1, "fluency": 2, "decision_correct": true, "note": "says 'film' instead of play; sentence repeated verbatim"}
+{"item_id": "s0415-gen", "label": "D", "faithfulness": 3, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "attributes theatre's role in [3] to the chorus"}
+{"item_id": "s0415-gen", "label": "E", "faithfulness": 3, "citation_accuracy": 3, "completeness": 5, "richness": 2, "fluency": 4, "decision_correct": true, "note": "audience behaviour in [2] misattributed to chorus"}
+{"item_id": "s0415-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 2, "fluency": 5, "decision_correct": true, "note": "good but single copied line"}
+{"item_id": "s0415-gen", "label": "G", "faithfulness": 4, "citation_accuracy": 3, "completeness": 5, "richness": 2, "fluency": 5, "decision_correct": true, "note": "second sentence: [1] is about theatre, not chorus"}
+{"item_id": "s0415-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 1, "completeness": 5, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0415-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-seed", "label": "D", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "semicircle cited to [2] but is in [1]"}
+{"item_id": "s0415-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0415-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; single sentence"}
+{"item_id": "s0415-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0415-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; omits that British Olympic Association made the claim"}
+{"item_id": "s0425-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 2, "fluency": 3, "decision_correct": true, "note": "repeats the Robert Dover sentence"}
+{"item_id": "s0425-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0425-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-gen", "label": "E", "faithfulness": 1, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "says BOA organised it; invents Dover claim; no citations"}
+{"item_id": "s0425-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; omits BOA 'first stirrings' point"}
+{"item_id": "s0425-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "correct refusal, not exact wording; accurate context from [3]"}
+{"item_id": "s0425-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-seed", "label": "A", "faithfulness": 2, "citation_accuracy": 2, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "attributes 1960 Rome venues to 1896 Games"}
+{"item_id": "s0425-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; ancient Games sentence tangential"}
+{"item_id": "s0425-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0425-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0425-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0448-gen", "label": "A", "faithfulness": 2, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "misattributes Korpi's release to Zimbardo; grammar errors"}
+{"item_id": "s0448-gen", "label": "B", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 3, "decision_correct": true, "note": "'He was only terminated' garbles meaning"}
+{"item_id": "s0448-gen", "label": "C", "faithfulness": 2, "citation_accuracy": 3, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "inverts causality; invents colleagues' role"}
+{"item_id": "s0448-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0448-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-gen", "label": "F", "faithfulness": 3, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "claims immersion caused termination, reversing source logic"}
+{"item_id": "s0448-gen", "label": "G", "faithfulness": 3, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations; 'he was aware' contradicts 'overlooked'"}
+{"item_id": "s0448-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-hard_neg", "label": "B", "faithfulness": 2, "citation_accuracy": 2, "completeness": 1, "richness": 2, "fluency": 3, "decision_correct": false, "note": "answers unanswerable item; conflates recruitment ad with role assignment"}
+{"item_id": "s0448-hard_neg", "label": "C", "faithfulness": 2, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 4, "decision_correct": false, "note": "answers unanswerable item; vague invented claim, no citations"}
+{"item_id": "s0448-hard_neg", "label": "D", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 2, "fluency": 5, "decision_correct": false, "note": "invents random assignment, cited to [3]"}
+{"item_id": "s0448-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "truncated sentence about the ad; thin"}
+{"item_id": "s0448-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good; some claims cited to [4] are in [5]"}
+{"item_id": "s0448-seed", "label": "C", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "role assignment cited to [3], which lacks it"}
+{"item_id": "s0448-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0448-seed", "label": "F", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "invented 'Stanford Pittsburgh University'; garbled repetition"}
+{"item_id": "s0448-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0448-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "1971 and fake prison cited to [5]; facts are in [3]"}
+{"item_id": "s0462-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "good but thin"}
+{"item_id": "s0462-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 3, "decision_correct": true, "note": "repeats first sentence"}
+{"item_id": "s0462-gen", "label": "C", "faithfulness": 3, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "invents 'spring reaches its limit' detail"}
+{"item_id": "s0462-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "good; one long sentence"}
+{"item_id": "s0462-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "grammar errors"}
+{"item_id": "s0462-gen", "label": "F", "faithfulness": 3, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "reverses resistance/current causality from [3]"}
+{"item_id": "s0462-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-gen", "label": "H", "faithfulness": 2, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": false, "note": "garbled, wrong citation [2], effectively refuses answerable item"}

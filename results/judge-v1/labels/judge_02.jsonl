@@ -1,0 +1,96 @@
+{"item_id": "s0047-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "third sentence repeats first; no health effects"}
+{"item_id": "s0047-seed", "label": "B", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'better health outcomes' loosely generalises [5]"}
+{"item_id": "s0047-seed", "label": "C", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'improve gene expression' overstates [4]"}
+{"item_id": "s0047-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 2, "fluency": 4, "decision_correct": true, "note": "repetitive; structure only, single source"}
+{"item_id": "s0047-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0047-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "grammar error 'a kinks'; thin health point"}
+{"item_id": "s0047-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0047-seed", "label": "H", "faithfulness": 4, "citation_accuracy": 3, "completeness": 2, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled second sentence; unsaturated fats missing"}
+{"item_id": "s0080-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; omits extended host dependence"}
+{"item_id": "s0080-gen", "label": "B", "faithfulness": 4, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "no citations; calls prey 'host'"}
+{"item_id": "s0080-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; omits extended host dependence"}
+{"item_id": "s0080-gen", "label": "D", "faithfulness": 4, "citation_accuracy": 3, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "first sentence uncited; inferred shared-benefit claim"}
+{"item_id": "s0080-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "awkward 'predation kills' phrasing"}
+{"item_id": "s0080-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "repetitive; predation killing cited to [5] not [2]"}
+{"item_id": "s0080-gen", "label": "G", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled; wrongly calls parasitism mutualism"}
+{"item_id": "s0080-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "minor grammar 'unlike predator'"}
+{"item_id": "s0080-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-seed", "label": "B", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": true, "note": "incoherent; defines symbiosis as mutualism"}
+{"item_id": "s0080-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 3, "decision_correct": true, "note": "broken type list sentence"}
+{"item_id": "s0080-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0080-seed", "label": "E", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "false gap claim; [5] covers evolution"}
+{"item_id": "s0080-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "commensalism not defined"}
+{"item_id": "s0080-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "types listed but not defined"}
+{"item_id": "s0080-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "[2] does not support last sentence"}
+{"item_id": "s0099-gen", "label": "A", "faithfulness": 4, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "self-contradictory gap claim; misses $15,221 figure"}
+{"item_id": "s0099-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0099-gen", "label": "C", "faithfulness": 3, "citation_accuracy": 5, "completeness": 2, "richness": 1, "fluency": 5, "decision_correct": true, "note": "falsely claims restoration cost absent"}
+{"item_id": "s0099-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "[3] cited but irrelevant"}
+{"item_id": "s0099-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "misses $15,221 estimate"}
+{"item_id": "s0099-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no bracket citation; misses $15,221 estimate"}
+{"item_id": "s0099-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "C", "faithfulness": 4, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "non-exact refusal; terraces misattributed to [2]"}
+{"item_id": "s0099-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "correct refusal, not exact wording"}
+{"item_id": "s0099-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-partial", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "does not flag missing construction info"}
+{"item_id": "s0099-partial", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "does not flag missing construction info"}
+{"item_id": "s0099-partial", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; terrace benefits are covered"}
+{"item_id": "s0099-partial", "label": "D", "faithfulness": 2, "citation_accuracy": 2, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "invents flat surfaces; crop cover misframed as building"}
+{"item_id": "s0099-partial", "label": "E", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "false causal link to crop cover; gap not flagged"}
+{"item_id": "s0099-partial", "label": "F", "faithfulness": 1, "citation_accuracy": 1, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "invents construction methods and mechanisms"}
+{"item_id": "s0099-partial", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-partial", "label": "H", "faithfulness": 2, "citation_accuracy": 2, "completeness": 2, "richness": 2, "fluency": 4, "decision_correct": true, "note": "invents flat steps and slowed water"}
+{"item_id": "s0099-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0099-seed", "label": "B", "faithfulness": 4, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "farmers 'offer incentives' misattributes [5]"}
+{"item_id": "s0099-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no prevention methods given"}
+{"item_id": "s0099-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "circular definition"}
+{"item_id": "s0099-seed", "label": "E", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 4, "decision_correct": true, "note": "garbled incentives/cost sentence"}
+{"item_id": "s0099-seed", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'maintain nutrient levels' not in sources"}
+{"item_id": "s0099-seed", "label": "G", "faithfulness": 2, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled, repetitive; [3] content cited to [2]"}
+{"item_id": "s0099-seed", "label": "H", "faithfulness": 4, "citation_accuracy": 1, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "no citations; farmers offering incentives misattributed"}
+{"item_id": "s0109-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "irrelevant NPS sentence"}
+{"item_id": "s0109-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-gen", "label": "D", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 1, "fluency": 3, "decision_correct": true, "note": "contradicts itself with false gap claim"}
+{"item_id": "s0109-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0109-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 1, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0109-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0109-gen", "label": "H", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "last sentence's causal claim not in sources"}
+{"item_id": "s0109-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0109-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "magma contact cited to [2], is in [5]"}
+{"item_id": "s0109-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0109-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0109-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "magma contact cited to [2], is in [5]"}
+{"item_id": "s0109-seed", "label": "G", "faithfulness": 4, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 3, "decision_correct": true, "note": "garbled pressure sentence"}
+{"item_id": "s0109-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-gen", "label": "A", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": true, "note": "invented, garbled; contradicts itself"}
+{"item_id": "s0128-gen", "label": "B", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "invented causal link to six-sided structure"}
+{"item_id": "s0128-gen", "label": "C", "faithfulness": 4, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "false gap claim contradicts own answer"}
+{"item_id": "s0128-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 2, "fluency": 3, "decision_correct": true, "note": "repetitive"}
+{"item_id": "s0128-gen", "label": "E", "faithfulness": 2, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; invents condensation and growth details"}
+{"item_id": "s0128-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "slightly repetitive"}

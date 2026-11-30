@@ -35,9 +35,10 @@ def main():
     parser.add_argument("--run", required=True, help="training/runs/<run>")
     parser.add_argument("--quants", nargs="*", default=["Q4_K_M"])
     parser.add_argument("--keep-f16", action="store_true")
+    parser.add_argument("--source", help="model folder to export (default: runs/<run>/merged)")
     args = parser.parse_args()
 
-    merged = RUNS / args.run / "merged"
+    merged = Path(args.source) if args.source else RUNS / args.run / "merged"
     if not merged.exists():
         raise SystemExit(f"{merged} not found; run training/finetune.py first")
 
@@ -54,7 +55,9 @@ def main():
     registry_path = MODELS_DIR / "models.json"
     registry = json.loads(registry_path.read_text())
     train_log = RUNS / args.run / "train_log.json"
-    config = json.loads((RUNS / args.run / "config.json").read_text())
+    config_path = RUNS / args.run / "config.json"
+    config = json.loads(config_path.read_text()) if config_path.exists() else {
+        "model": f"{args.run} (pruned, not healed)"}
 
     for quant in args.quants:
         name = f"{args.run}-{quant.lower()}"

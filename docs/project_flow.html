@@ -1,0 +1,278 @@
+<title>Grounded SLM Project Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: a header, a four-lane flow board (one lane per stage, files as chips,
+   arrows between lanes), then a reference section per stage and a folder map. */
+:root {
+  --bg: #f6f7f8;
+  --panel: #ffffff;
+  --ink: #17202a;
+  --muted: #5b6673;
+  --line: #d6dbe1;
+  --accent: #0f766e;      /* teal: data/files */
+  --accent-soft: #e2f3f1;
+  --code: #eef1f4;
+  --runtime: #1d4ed8; --runtime-soft: #e6edfc;
+  --datagen: #a16207; --datagen-soft: #fbf3e1;
+  --train: #7c3aed;   --train-soft: #f0eafd;
+  --evalc: #0f766e;   --evalc-soft: #e2f3f1;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1419; --panel: #161d25; --ink: #e6ebf0; --muted: #9aa6b2; --line: #2a3440;
+    --accent: #5eead4; --accent-soft: #10302d; --code: #1d2630;
+    --runtime: #93b4ff; --runtime-soft: #172440;
+    --datagen: #f2c063; --datagen-soft: #33270f;
+    --train: #c4a6ff; --train-soft: #251a3d;
+    --evalc: #5eead4; --evalc-soft: #10302d;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1419; --panel: #161d25; --ink: #e6ebf0; --muted: #9aa6b2; --line: #2a3440;
+  --accent: #5eead4; --accent-soft: #10302d; --code: #1d2630;
+  --runtime: #93b4ff; --runtime-soft: #172440;
+  --datagen: #f2c063; --datagen-soft: #33270f;
+  --train: #c4a6ff; --train-soft: #251a3d;
+  --evalc: #5eead4; --evalc-soft: #10302d;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body);
+  font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 64px;
+}
+.wrap { max-width: 1180px; margin: 0 auto; display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: 0.01em; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.1; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0; max-width: 68ch; }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+code { background: var(--code); padding: 1px 5px; border-radius: 4px; }
+a { color: var(--accent); }
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+header { display: grid; gap: 12px; }
+.lede { color: var(--muted); font-size: 1.05rem; }
+.rules { display: flex; flex-wrap: wrap; gap: 8px; }
+.rule { font-family: var(--mono); font-size: 0.8rem; border: 1px solid var(--line); background: var(--panel); padding: 4px 10px; border-radius: 999px; }
+
+/* Flow board */
+.board-scroll { overflow-x: auto; }
+.board { display: grid; grid-template-columns: repeat(4, minmax(230px, 1fr)); gap: 0; min-width: 960px; }
+.lane { position: relative; padding: 16px 22px 18px 16px; border-left: 4px solid var(--lc); background: var(--panel); display: grid; gap: 10px; align-content: start; }
+.lane + .lane { border-left-width: 4px; }
+.lane:not(:last-child)::after {
+  content: ""; position: absolute; right: -9px; top: 50%; width: 18px; height: 18px;
+  background: var(--panel); border-top: 2px solid var(--line); border-right: 2px solid var(--line);
+  transform: translateY(-50%) rotate(45deg); z-index: 2;
+}
+.lane.runtime { --lc: var(--runtime); --ls: var(--runtime-soft); }
+.lane.datagen { --lc: var(--datagen); --ls: var(--datagen-soft); }
+.lane.train   { --lc: var(--train);   --ls: var(--train-soft); }
+.lane.evalx   { --lc: var(--evalc);   --ls: var(--evalc-soft); }
+.lane h3 { color: var(--lc); }
+.step { display: grid; gap: 4px; }
+.step .what { font-size: 0.84rem; color: var(--muted); }
+.chip { font-family: var(--mono); font-size: 0.78rem; background: var(--ls); color: var(--ink); border-radius: 4px; padding: 3px 7px; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+.chip.file::before { content: "▤ "; color: var(--lc); }
+.chip.script::before { content: "▸ "; color: var(--lc); }
+.down { color: var(--muted); font-size: 0.8rem; padding-left: 4px; }
+.feedback { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 0.85rem; color: var(--muted); }
+.feedback b { color: var(--ink); font-weight: 600; }
+
+/* Stage reference */
+.stages { display: grid; gap: 18px; }
+.stage { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; display: grid; gap: 14px; border-top: 3px solid var(--lc); }
+.stage.runtime { --lc: var(--runtime); } .stage.datagen { --lc: var(--datagen); }
+.stage.train { --lc: var(--train); } .stage.evalx { --lc: var(--evalc); } .stage.models { --lc: var(--muted); }
+.stage-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.stage-head .eyebrow { color: var(--lc); }
+.io { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.io > div { min-width: 0; display: grid; gap: 6px; align-content: start; }
+.io h4 { margin: 0; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.io ul { margin: 0; padding-left: 18px; display: grid; gap: 3px; }
+pre { margin: 0; background: var(--code); border-radius: 6px; padding: 10px 12px; overflow-x: auto; font-family: var(--mono); font-size: 0.8rem; line-height: 1.5; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; }
+.fact { font-size: 0.82rem; border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; font-variant-numeric: tabular-nums; }
+.fact b { font-weight: 600; }
+
+/* Folder map */
+.table-scroll { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 0.88rem; }
+th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+tr:last-child td { border-bottom: 0; }
+td:first-child { font-family: var(--mono); font-size: 0.82rem; white-space: nowrap; }
+.tag { font-family: var(--mono); font-size: 0.7rem; padding: 1px 6px; border-radius: 3px; background: var(--code); color: var(--muted); }
+footer { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 640px) { body { font-size: 14px; } .stage { padding: 16px; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">On-device AI search · project map</span>
+    <h1>How data and files move through the project</h1>
+    <p class="lede">A web question goes in; a short answer comes out that uses only the retrieved sources and cites every sentence. Around that app sit three supporting pipelines: generating training data with a frontier model, training and shrinking the local models, and measuring every model on the same frozen test set.</p>
+    <div class="rules">
+      <span class="rule">Answer only from sources [1]–[5]</span>
+      <span class="rule">Cite every sentence</span>
+      <span class="rule">2–5 sentences</span>
+      <span class="rule">Otherwise: "The sources do not contain the answer."</span>
+      <span class="rule">Target: CPU, &lt; 4 GB RAM</span>
+    </div>
+  </header>
+
+  <section aria-labelledby="flow-title" style="display:grid; gap:12px">
+    <h2 id="flow-title">The flow at a glance</h2>
+    <p>Read left to right. Each lane is a stage; chips are the files (▤) and scripts (▸) involved. The same prompt file, <code>prompts.py</code>, is used in every lane, so the model sees the same input format in the app, in training data and in evaluation.</p>
+    <div class="board-scroll">
+      <div class="board" role="list">
+        <div class="lane runtime" role="listitem">
+          <span class="eyebrow">1 · Runtime</span>
+          <h3>Answer a question</h3>
+          <div class="step"><span class="chip script">search.py</span><span class="what">DuckDuckGo (Bing backend), ~6 URLs</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">extract.py</span><span class="what">trafilatura main text → 200-word chunks, 40 overlap</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">rank.py</span><span class="what">BM25 → top 20 chunks</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">agent.py</span><span class="what">model answers from ranks 1–5; retry loop: 6–10, then a new search</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">app.py</span><span class="what">Streamlit UI: answer, URLs, ranked chunks, agent flow</span></div>
+        </div>
+        <div class="lane datagen" role="listitem">
+          <span class="eyebrow">2 · Data generation</span>
+          <h3>Build grounded data</h3>
+          <div class="step"><span class="chip file">datagen/seed_questions.jsonl</span><span class="what">480 questions, 24 domains (Opus 5.5)</span></div>
+          <div class="down">↓ same search/extract/rank as runtime</div>
+          <div class="step"><span class="chip script">datagen/retrieve.py</span><span class="chip file">datagen/raw/s0001.json…</span><span class="what">top 20 passages per question</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">make_label_batches.py</span><span class="chip file">datagen/batches/batch_NN.md</span><span class="what">split by topic: test / val / train</span></div>
+          <div class="down">↓ Opus 5.5 agents follow SPEC.md</div>
+          <div class="step"><span class="chip file">datagen/labels/batch_NN.jsonl</span><span class="what">seed · gen · hard_neg · partial</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">build_dataset.py</span><span class="chip file">data/train.jsonl · val.jsonl</span><span class="chip file">eval/data/test_v2.jsonl</span></div>
+        </div>
+        <div class="lane train" role="listitem">
+          <span class="eyebrow">3 · Training</span>
+          <h3>Improve and shrink</h3>
+          <div class="step"><span class="chip script">training/finetune.py</span><span class="what">LoRA on Qwen3.5-0.8B; loss on answer tokens only</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">training/prune.py</span><span class="what">Qwen3-4B: score layers, drop the 25% that change their input least</span></div>
+          <div class="down">↓ heal with finetune.py --load-4bit</div>
+          <div class="step"><span class="chip file">training/runs/&lt;run&gt;/merged/</span><span class="what">Hugging Face weights</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">training/export.py</span><span class="chip file">models/&lt;run&gt;-q4_k_m/*.gguf</span><span class="what">GGUF + quantize, registered in models.json</span></div>
+        </div>
+        <div class="lane evalx" role="listitem">
+          <span class="eyebrow">4 · Evaluation</span>
+          <h3>Compare every model</h3>
+          <div class="step"><span class="chip file">models/models.json</span><span class="what">every model, base or trained</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip script">eval/run_eval.py</span><span class="what">llama-server, temperature 0, frozen passages, CPU or GPU</span></div>
+          <div class="down">↓ scored by eval/metrics.py</div>
+          <div class="step"><span class="chip file">results/&lt;run&gt;/&lt;model&gt;/</span><span class="what">answers.jsonl · prompts.md · review.md · metrics.json</span></div>
+          <div class="down">↓</div>
+          <div class="step"><span class="chip file">results/&lt;run&gt;/summary.md</span><span class="chip file">results/PROGRESS.md</span><span class="what">comparison tables and the dated log</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="feedback">
+      <span><b>Feedback loop:</b> review.md flags (no citations, invented facts, off-topic answers) decide what the training data must teach.</span>
+      <span><b>Frontier reference:</b> <code>frontier/</code> holds paste-ready prompts for ChatGPT, Gemini and Claude; their answers are scored the same way.</span>
+    </div>
+  </section>
+
+  <section class="stages" aria-labelledby="stages-title">
+    <h2 id="stages-title">Stage by stage</h2>
+
+    <article class="stage runtime">
+      <div class="stage-head"><span class="eyebrow">1 · Runtime</span><h3>Search, rank and answer</h3></div>
+      <p>The app runs the same retrieval the dataset was built with, then asks the selected local model to answer from the five best-ranked chunks. In agentic mode the code, not the model, decides what happens after a refusal.</p>
+      <div class="io">
+        <div><h4>Reads</h4><ul><li>the user's question</li><li><code>models/models.json</code> and a <code>.gguf</code> file</li><li><code>prompts.py</code> (rules and passage format)</li></ul></div>
+        <div><h4>Writes</h4><ul><li>nothing to disk except <code>results/app-server.log</code></li><li>a trace shown in the UI: URLs, ranked chunks, steps</li></ul></div>
+        <div><h4>Run</h4><pre>streamlit run app.py
+python agent.py "How do submarines dive?" --agentic</pre></div>
+      </div>
+      <div class="facts"><span class="fact">Model server: llama.cpp <b>b12314</b> (CPU and CUDA builds)</span><span class="fact">Retry loop: ranks 1–5 → 6–10 → new keyword search</span><span class="fact">0.8B on CPU: about <b>14 s</b> per question, search included</span></div>
+    </article>
+
+    <article class="stage datagen">
+      <div class="stage-head"><span class="eyebrow">2 · Data generation</span><h3>Grounded training and test data</h3></div>
+      <p>A frontier model never answers from its own knowledge here. It only labels passages that our own retrieval produced, so the data matches what the small model will see. Every item is validated by code before it enters a split.</p>
+      <div class="io">
+        <div><h4>Item types per topic</h4><ul><li><b>seed</b>: the original question, judged from sources 1–5</li><li><b>gen</b>: a new, fully answerable question</li><li><b>hard_neg</b>: on-topic but not answered → refusal</li><li><b>partial</b>: one part answered, then "The sources do not say …"</li><li><b>offtopic_neg</b>: scripted, unrelated passages → refusal</li></ul></div>
+        <div><h4>Validation</h4><ul><li>citations within 1–5, every sentence cited</li><li>90 words or fewer, exact refusal text</li><li>groundedness 40% or higher, on-topic, no duplicates</li></ul></div>
+        <div><h4>Run</h4><pre>python datagen/retrieve.py --workers 3
+python datagen/make_label_batches.py
+# labelling agents write datagen/labels/
+python datagen/build_dataset.py</pre></div>
+      </div>
+      <div class="facts"><span class="fact">train <b>1,579</b></span><span class="fact">val <b>87</b></span><span class="fact">test_v2 <b>114</b> (frozen)</span><span class="fact">rejected <b>6</b> of about 1,760</span><span class="fact">answers average <b>56</b> words</span></div>
+    </article>
+
+    <article class="stage train">
+      <div class="stage-head"><span class="eyebrow">3 · Training</span><h3>Fine-tune the small model, prune the large one</h3></div>
+      <p>Qwen3.5-0.8B is fine-tuned so it cites and refuses correctly without examples in the prompt. Qwen3-4B already behaves well but is too large for the target, so its least useful layers are removed and a short fine-tune heals it.</p>
+      <div class="io">
+        <div><h4>Reads</h4><ul><li><code>data/train.jsonl</code>, <code>data/val.jsonl</code></li><li>base weights from Hugging Face</li></ul></div>
+        <div><h4>Writes</h4><ul><li><code>training/runs/&lt;run&gt;/adapter/</code>, <code>merged/</code>, <code>train_log.json</code></li><li><code>layer_scores.json</code>, <code>pruned/</code> (pruning)</li><li><code>models/&lt;run&gt;-q4_k_m/</code> + entry in <code>models.json</code></li></ul></div>
+        <div><h4>Run</h4><pre>training/.venv/bin/python training/finetune.py --name qwen35-08b-ft-v1 --grad-checkpointing
+training/.venv/bin/python training/prune.py --name qwen3-4b-pruned25 --drop-frac 0.25
+training/.venv/bin/python training/export.py --run qwen35-08b-ft-v1</pre></div>
+      </div>
+      <div class="facts"><span class="fact">0.8B fine-tune: <b>48.8 min</b>, right decisions 94% → <b>99%</b>, citations 12% → <b>100%</b></span><span class="fact">4B pruned 25% + healed: RAM 4.67 → <b>3.61 GB</b>, CPU latency −30%</span><span class="fact">GPU: RTX 4070 Laptop, 8 GB</span><span class="fact">LoRA r=16, about <b>1.4%</b> of weights trained</span><span class="fact">0.8B: about <b>0.7 s</b> per example, <b>2.2 GB</b> VRAM</span><span class="fact">Logits computed for the answer only (248k-token vocabulary)</span></div>
+    </article>
+
+    <article class="stage evalx">
+      <div class="stage-head"><span class="eyebrow">4 · Evaluation</span><h3>One frozen test set, many models</h3></div>
+      <p>Every model gets the same passages at temperature 0, in its own chat template. Saved answers can be rescored when a metric changes, so no model is rerun selectively.</p>
+      <div class="io">
+        <div><h4>Metrics</h4><ul><li>right answer-or-refuse decision, exact refusal</li><li>citations present, valid and per sentence</li><li>groundedness, off-topic answers</li><li>peak RAM and VRAM, tokens per second, latency</li></ul></div>
+        <div><h4>Per-model outputs</h4><ul><li><code>answers.jsonl</code>: everything, raw</li><li><code>prompts.md</code>: exact prompts and answers</li><li><code>review.md</code>: only the flagged answers, each with its reason</li><li><code>metrics.json</code>, <code>server.log</code></li></ul></div>
+        <div><h4>Run</h4><pre>python eval/run_eval.py --run test-v2-0shot --gpu \
+  --testset eval/data/test_v2.jsonl --normalize-refusal
+python eval/rescore.py --run test-v2-0shot \
+  --testset eval/data/test_v2.jsonl
+python eval/prompt_cost.py --gpu</pre></div>
+      </div>
+      <div class="facts"><span class="fact">test_v2 hard negatives refused: 0.8B <b>17/24</b>, Granite <b>11/24</b>, Qwen3-4B <b>23/24</b></span><span class="fact">5 prompt examples: +2.2 s per question on CPU for the 0.8B</span></div>
+    </article>
+  </section>
+
+  <section aria-labelledby="folders-title" style="display:grid; gap:12px">
+    <h2 id="folders-title">Folder map</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Path</th><th>What lives there</th><th>In git</th></tr></thead>
+        <tbody>
+          <tr><td>search.py · extract.py · rank.py · pipeline.py</td><td>Retrieval used by the app and by dataset generation</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>prompts.py</td><td>The single prompt: rules, passage format, refusal text, few-shot variants</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>agent.py · app.py</td><td>Model server manager, retry loop, Streamlit interface</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>models/</td><td><code>models.json</code> registry; <code>&lt;name&gt;/*.gguf</code> weights</td><td><span class="tag">registry only</span></td></tr>
+          <tr><td>tools/</td><td>llama.cpp CPU build, CUDA build and source (for GGUF conversion)</td><td><span class="tag">no</span></td></tr>
+          <tr><td>datagen/</td><td>Seed questions, retrieved passages, batches, labels, labelling spec, builders</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>data/</td><td><code>train.jsonl</code>, <code>val.jsonl</code> in chat format</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>training/</td><td>Separate venv; finetune, prune, export; <code>runs/</code> with adapters and merged weights</td><td><span class="tag">scripts only</span></td></tr>
+          <tr><td>eval/</td><td>Test sets, runner, metrics, review, rescore, prompt cost</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>frontier/</td><td>Prompts to paste into frontier chat models, and their scored answers</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>results/</td><td>One folder per run; <code>PROGRESS.md</code> dated log</td><td><span class="tag">yes</span></td></tr>
+          <tr><td>docs/</td><td>This map and the per-stage write-ups for the report</td><td><span class="tag">yes</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>Status as of 25 Nov 2026: complete. The fine-tuned Qwen3.5-0.8B scores 99% right decisions with 100% citations at 0.96 GB RAM and 4.3 s per answer on CPU. Qwen3-4B pruned 25% and healed drops from 4.67 to 3.61 GB RAM (under the 4 GB target) and is 30% faster per answer. Write-ups for each stage are in <code>docs/writeups/</code>.</footer>
+</div>

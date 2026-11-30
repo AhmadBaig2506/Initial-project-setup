@@ -1,0 +1,17 @@
+{
+  "name": "qwen3-4b-pruned25-healed",
+  "model": "training/runs/qwen3-4b-pruned25/pruned",
+  "train": "/mnt/c/Users/j15t3/Documents/Programming/Embedded On-Device/Initial-project-setup/data/train.jsonl",
+  "val": "/mnt/c/Users/j15t3/Documents/Programming/Embedded On-Device/Initial-project-setup/data/val.jsonl",
+  "epochs": "1.0",
+  "lr": "0.0002",
+  "lora_r": "16",
+  "lora_alpha": "32",
+  "batch_size": "1",
+  "grad_accum": "16",
+  "max_len": "2048",
+  "max_train": "600",
+  "seed": "0",
+  "load_4bit": "True",
+  "grad_checkpointing": "True"
+}

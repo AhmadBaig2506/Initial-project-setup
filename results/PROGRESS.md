@@ -243,3 +243,255 @@ So far: 12 of 27 batches labelled (all 4 test batches), with **3 rejections out 
 - test_v2 is now the main benchmark for fine-tuning: hard_neg accuracy, citation rate and gen accuracy are the key numbers.
 
 **Next:** finish retrieval and labelling of the 16 remaining train/val batches, build the final `train.jsonl` / `val.jsonl`, then fine-tune Qwen3.5-0.8B (step 5).
+
+## 2026-11-25 05:01 — Dataset complete; fine-tuning setup; new plan for Qwen3-4B
+
+**Dataset (`data/`, built by `datagen/build_dataset.py` from 27 Opus 5.5 labelling batches):**
+
+| Split | Items | answerable | partial | unanswerable | seed | gen | hard_neg | partial (type) | offtopic_neg |
+|---|---|---|---|---|---|---|---|---|---|
+| train | 1,579 | 849 | 151 | 579 | 427 | 431 | 432 | 146 | 143 |
+| val | 87 | 48 | 7 | 32 | 24 | 24 | 24 | 7 | 8 |
+| test (`test_v2`, frozen) | 87 + 27 baseline = 114 | | | | | | | | |
+
+- All 480 topics retrieved (top 20 passages each). Rejected by validation: 6 of about 1,760 items (4 answers sharing no key words with the question, 1 uncited sentence, 1 duplicate).
+- Non-refusal answers average 56 words (max 90). Train/val/test are split by topic, so no topic appears in two splits.
+- 9 labelling agents were interrupted by the usage limit and resumed afterwards; no work was lost.
+
+**Training environment** (`training/.venv`): torch 2.11 (CUDA 12.8), transformers 5.24, peft 0.22, trl 1.18, flash-linear-attention 0.6, on the RTX 4070 Laptop (8 GB).
+- `training/finetune.py`: LoRA (r=16, alpha=32, all linear layers), the model's own chat template with thinking off, loss on answer tokens only, prompt `v1` (0 examples).
+- **Memory fix:** Qwen3.5's 248k-token vocabulary made full-sequence logits about 8 GB. Logits are now computed only for the answer span (`logits_to_keep`), at batch 1 with 16-step gradient accumulation. A smoke run (64 examples) used 2.2 GB of VRAM at about 0.7 s per example with gradient checkpointing and the flash-linear-attention kernels. Without the kernels it was about 3 s per example.
+- `--load-4bit` (QLoRA) and a streaming LoRA merge into bf16 weights, for models too large for 8 GB of VRAM.
+- `training/export.py`: merged model → GGUF (F16) → `llama-quantize` (same llama.cpp b12314), registered in `models/models.json`.
+
+**Decision (user):** fine-tune **only Qwen3.5-0.8B** (to improve its behaviour), and **prune + heal Qwen3-4B** (to cut RAM and latency).
+- `training/prune.py`: Block Influence scoring (1 − cosine similarity between each layer's input and output) on 64 training examples, with the 4B model in 4-bit on the GPU. It removes the lowest-scoring 25% of layers, never the first or last, by streaming the safetensors shards so the 8 GB model never has to fit in the 7 GB of WSL RAM.
+- Healing: QLoRA on the training set, then a streaming merge, then GGUF.
+
+**Running now:** `qwen35-08b-ft-v1`, a 3-epoch fine-tune of Qwen3.5-0.8B on the 1,579 training examples, about 1 hour.
+
+## 2026-11-25 05:58 — Step 5: fine-tuned Qwen3.5-0.8B (`qwen35-08b-ft-v1`)
+
+**Training:** LoRA r=16 / alpha 32 on all linear layers (10.8M of 763M parameters trainable), 1,577 training examples (2 dropped for being over 2,048 tokens), 3 epochs, lr 2e-4 with a cosine schedule, batch 1 × 16 gradient accumulation, bf16, gradient checkpointing, loss on answer tokens only, prompt `v1` (0 examples). **48.8 min on the RTX 4070 Laptop, 2.19 GB peak VRAM.**
+
+| Epoch | 0.5 | 1.0 | 2.0 | 2.5 | 3.0 |
+|---|---|---|---|---|---|
+| Validation loss | 0.307 | **0.289** | 0.294 | 0.358 | 0.353 |
+
+Validation loss is lowest after 1 epoch and rises in epoch 3, a sign of mild overfitting on next-token loss. The behaviour metrics below are what matter, and they are near the ceiling, so a 1-epoch rerun was not needed.
+
+**Export:** merged → GGUF F16 → `llama-quantize` Q4_K_M = 0.53 GB (the same size as the base model's Q4 file). Registered as `qwen35-08b-ft-v1-q4_k_m`.
+
+**test_v2 (114 items, GPU, prompt v1 = 0 examples, refusal normalization on):**
+
+| Model | Behaviour | Exact refusal | Cites | Coverage | Groundedness | Off-topic | Words | seed | gen | partial | hard_neg | offtopic | baseline | Flagged |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.5-0.8B base | 94% | 81% | 12% | 10% | 82% | 1 | 45 | 24/24 | 24/24 | 7/7 | 17/24 | 8/8 | 27/27 | 79 |
+| Qwen3.5-0.8B base + 5 examples | 76% | 97% | 92% | 90% | 68% | 0 | 43 | 20/24 | 7/24 | 4/7 | 23/24 | 8/8 | 25/27 | 47 |
+| **Qwen3.5-0.8B fine-tuned** | **99%** | **100%** | **100%** | **97%** | **92%** | 0 | 59 | 24/24 | 23/24 | 7/7 | **24/24** | 8/8 | 27/27 | **7** |
+| Qwen3-4B-2507 base | 99% | 97% | 100% | 93% | 74% | 0 | 79 | 24/24 | 24/24 | 7/7 | 23/24 | 8/8 | 27/27 | 20 |
+
+**Observations**
+- The fine-tuned 0.8B **matches or beats Qwen3-4B on every behaviour metric** at a fifth of the file size (0.53 vs 2.50 GB) and about 3× lower GPU latency (0.38 s vs 1.26 s per answer).
+- It needs no examples in the prompt, so it avoids the +2.2 s per question that the 5-example prompt costs on the CPU. It also avoids that prompt's over-refusal (gen 7/24 → 23/24).
+- Hard negatives went from 17/24 to **24/24**, and citations from 12% to 100%. Groundedness rose to 92%, the highest of any model, including Opus 5.5 at 86% on the mini set.
+- Remaining issues: 1 false refusal (s0351-gen, "common types of advertising") and 6 answers with one uncited sentence.
+
+**Next:** prune Qwen3-4B by 25% (step 8, per the user's decision), heal it, and compare.
+
+## 2026-11-25 06:18 — Step 8: Qwen3-4B pruned 25% (before healing)
+
+**Layer scoring** (`training/runs/qwen3-4b-pruned25/layer_scores.json`): Block Influence on 64 training examples, 4-bit on the GPU.
+- Layer 0 = 0.878 and layer 35 = 0.200 are essential.
+- Layers 1–24 score 0.05–0.10.
+- **Layers 25–33 score lowest (0.030–0.041) and were removed**, a contiguous block of deep layers (the pattern ShortGPT reports).
+- Result: 36 → **27 layers**; bf16 8.0 → 6.2 GB; **GGUF Q4_K_M 2.50 → 1.95 GB (−22%)**.
+
+**test_v2, not healed** (GPU, v1 + normalization):
+
+| Model | File | Behaviour | Refuses unanswerable | Cites | Groundedness | Off-topic | Words | Latency |
+|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B original | 2.50 GB | 99% | 97% | 100% | 74% | 0 | 79 | 1.26 s |
+| Qwen3-4B pruned 25%, not healed | 1.95 GB | 70% | **8%** | **7%** | 44% | **20** | 128 | 3.73 s |
+
+The unhealed model is broken. It degenerates into mixed-script text and repeated punctuation (e.g. "预警迹象出现在当天或两天前，包括便秘,,,,,,…", "eryc,))))))))"), so it "answers" almost everything (behaviour 70% only because answerable items are scored as answered) and runs into the 320-token limit (hence 3.7 s). This confirms healing is required.
+
+**Healing started:** QLoRA (4-bit base, LoRA r=16) on the 1,577 training examples, 1 epoch, then a streaming merge into the bf16 shards.
+
+**Interface update:** the app now shows the URLs as soon as the search returns, updates each URL's fetch status as pages are extracted (now in parallel), and shows the ranked chunks as soon as BM25 finishes, before the model answers. Enter submits the question. Compare mode runs 2–4 models on one shared search.
+
+## 2026-11-25 11:08 — Healing restarted (self-restart check)
+
+- The first healing run (all 1,577 examples, 1 epoch) was **far slower than estimated**, not crashed. A 16-example test measured **about 6–8 s per example** for the 4-bit, 27-layer model with gradient checkpointing, against 0.7 s for the 0.8B fine-tune. The GPU averaged only about 35% utilisation (bitsandbytes 4-bit dequantization plus Python overhead at batch 1), so the full epoch would take about 3.5 h. It was stopped after 4.5 h, before finishing.
+- Without gradient checkpointing it runs out of memory (8 GB), so checkpointing stays on.
+- A smoke test also found a bug: the streaming merge copied read-only tokenizer files from the Hugging Face cache, and saving the tokenizer then failed with `Permission denied`. Fixed by copying with `shutil.copyfile` and setting file modes to 0644 (also in `prune.py`).
+- **Restarted healing on 600 of the 1,577 training examples, 1 epoch (about 70 min).** ShortGPT-style healing needs much less data than full fine-tuning. If quality doesn't recover enough, a second run can use the rest.
+
+## 2026-11-25 11:52 — Step 8 results: Qwen3-4B pruned 25% + healed
+
+**Healing:** QLoRA (4-bit NF4 base, LoRA r=16 / alpha 32, all linear layers; 24.8M trainable of 3.14B), 600 training examples, 1 epoch. **22.2 min, 5.1 GB peak VRAM**, validation loss 0.615. Streaming merge of 189 LoRA pairs into bf16 shards, then GGUF Q4_K_M = **1.95 GB**.
+
+**test_v2 (114 items, GPU, v1 + normalization):**
+
+| Model | File | Behaviour | Exact refusal | Cites | Coverage | Groundedness | Off-topic | Words | GPU latency | VRAM | hard_neg | gen | Flagged |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B original | 2.50 GB | 99% | 97% | 100% | 93% | 74% | 0 | 79 | 1.26 s | 3.19 GB | 23/24 | 24/24 | 20 |
+| Pruned 25%, not healed | 1.95 GB | 70% | 5% | 6% | 4% | 44% | 20 | 128 | 3.73 s | 5.72 GB | 3/24 | 24/24 | 112 |
+| **Pruned 25% + healed** | **1.95 GB** | **97%** | 97% | 97% | 88% | **79%** | 2 | 60 | **0.93 s** | **2.53 GB** | 23/24 | 22/24 | 30 |
+| Qwen3.5-0.8B fine-tuned (reference) | 0.53 GB | 99% | 100% | 100% | 97% | 92% | 0 | 59 | 0.38 s | 0.76 GB | 24/24 | 23/24 | 7 |
+
+Healed flags: 18 with some sentences uncited, 14 low groundedness, **8 cut off by repetition loops** (e.g. "…from depression to elalalalal…"), 6 too long, 3 wrong decisions, 2 off-topic, 2 with no citations.
+
+**CPU, the deployment target** (`results/cpu-4b-pruning/`, first 10 items of test_v2, 8 threads):
+
+| Model | Peak RAM | Prompt tok/s | Gen tok/s | Latency | Words |
+|---|---|---|---|---|---|
+| Qwen3-4B original | 4.67 GB ❌ | 44 | 9.0 | 21.8 s | 64 |
+| **Pruned 25% + healed** | **3.61 GB ✅ (−23%)** | 59 (+34%) | 11.7 (+30%) | 19.8 s (−9%) | 79 |
+| Qwen3.5-0.8B fine-tuned | 0.96 GB | 334 | 41.4 | 4.3 s | 46 |
+
+**Conclusions**
+- Pruning 25% + healing **brings Qwen3-4B under the 4 GB RAM target** (4.67 → 3.61 GB) and speeds up both prompt processing and generation by about 30%, for a 2-point drop in behaviour accuracy (99% → 97%). Groundedness actually rises (74% → 79%), because healing teaches the dataset's concise style.
+- The remaining damage is mostly **repetition loops** (8 of 114) and uncited sentences. More healing data (all 1,577 examples) or a repetition penalty may fix these.
+- Per-answer latency on the CPU improves less than token speed, because answer length varies. The fine-tuned 0.8B is still about 5× faster and better behaved.
+
+**Next (adjust pruning):** try **33% (12 layers)** to find where quality breaks. The next-lowest-scoring layers after 25–33 are 34, 20 and 16, which reach into the middle of the network.
+
+## 2026-11-25 15:17 — Vision-language weights: nothing to strip
+
+Checked at the user's suggestion to strip vision-language capabilities:
+- **Qwen3-4B-Instruct-2507** is text-only (`Qwen3ForCausalLM`, 0 of 398 tensors are vision). Nothing to strip; the pruned/healed variants are text-only as well.
+- **Qwen3.5-0.8B** on Hugging Face is a vision-language model (`Qwen3_5ForConditionalGeneration`; 153 of 488 tensors belong to the vision encoder). But:
+  - The **GGUF files we run contain only the language model**. llama.cpp keeps the vision encoder in a separate `mmproj` file, which was never downloaded.
+  - The **fine-tuned merge is text-only** (320 tensors, 0 vision), because `AutoModelForCausalLM` loads only the text decoder.
+- So every RAM, VRAM and speed figure in this log is already for text-only models.
+
+## 2026-11-25 15:58 — Pruning sweep: 33% (12 layers) vs 25%
+
+33% removed layers 16, 20 and 25–34 (24 layers left). Healed with the same recipe (QLoRA, 600 examples, 1 epoch: 19.8 min, 4.8 GB VRAM, validation loss **0.846** vs 0.615 at 25%). GGUF Q4_K_M = 1.77 GB.
+
+| Qwen3-4B | Layers | File | CPU RAM | CPU prompt / gen tok/s | CPU latency | Behaviour | Cites | Coverage | Groundedness | Off-topic | Repetition cut-offs | hard_neg | gen | Flagged | GPU latency | VRAM |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Original | 36 | 2.50 GB | 4.67 GB | 44 / 9.0 | 21.8 s | 99% | 100% | 93% | 74% | 0 | 0 | 23/24 | 24/24 | 20 | 1.26 s | 3.19 GB |
+| **25% + healed** | 27 | 1.95 GB | **3.61 GB** | 59 / 11.7 | 19.8 s | **97%** | 97% | 88% | **79%** | 2 | 8 | 23/24 | 22/24 | 30 | 0.93 s | 2.53 GB |
+| 33% + healed | 24 | 1.77 GB | 3.26 GB | 68 / 13.1 | 15.3 s | 90% | 94% | 85% | 66% | 5 | 5 | 24/24 | 21/24 | 42 | 0.72 s | 2.31 GB |
+
+**Decision: 25% is the sweet spot.** Going from 25% to 33% saves only 0.35 GB of RAM and adds about 15% speed, but costs 7 points of behaviour accuracy and 13 points of groundedness. Removing mid-network layers (16, 20) hurts much more than removing the deep block 25–33. Both pruned models meet the 4 GB target.
+
+**Next adjustment:** heal the 25% model on **all 1,577** training examples (instead of 600) to cut the repetition loops and uncited sentences.
+
+## 2026-11-25 17:11 — Final pruned model: Qwen3-4B 25% healed on the full training set
+
+Healing on **all 1,577 examples** (1 epoch): **57.1 min, 5.1 GB VRAM**. Validation loss went 0.478 (half epoch) → **0.440** (against 0.615 with 600 examples). GGUF Q4_K_M 1.95 GB → `qwen3-4b-pruned25-healed-full-q4_k_m`.
+
+| Model | File | CPU RAM | CPU gen tok/s | CPU latency | Behaviour | Exact refusal | Cites | Coverage | Groundedness | Off-topic | Repetition cut-offs | hard_neg | gen | Words | Flagged |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B original | 2.50 GB | 4.67 GB ❌ | 9.0 | 21.8 s | 99% | 97% | 100% | 93% | 74% | 0 | 0 | 23/24 | 24/24 | 79 | 20 |
+| 25% + healed (600 examples) | 1.95 GB | 3.61 GB | 11.7 | 19.8 s | 97% | 97% | 97% | 88% | 79% | 2 | 8 | 23/24 | 22/24 | 60 | 30 |
+| **25% + healed (1,577 examples)** | **1.95 GB** | **3.61 GB ✅** | 11.5 | **15.3 s** | **98%** | **100%** | **100%** | **94%** | **91%** | 0 | **1** | **24/24** | 22/24 | 55 | **15** |
+| Qwen3.5-0.8B fine-tuned | 0.53 GB | 0.96 GB | 41.4 | 4.3 s | 99% | 100% | 100% | 97% | 92% | 0 | 0 | 24/24 | 23/24 | 59 | 7 |
+
+**Conclusions**
+- With full-data healing, the **25%-pruned Qwen3-4B beats the original on almost every metric**:
+  - flagged answers 20 → 15
+  - groundedness 74% → 91%
+  - exact refusal 97% → 100%
+  - hard_neg 23 → 24 of 24
+  
+  It also uses **23% less RAM (now under the 4 GB target)** and has **30% lower CPU latency**, partly from shorter answers (55 vs 79 words). Behaviour accuracy is within 1 point of the original (98% vs 99%).
+- Healing data matters more than expected: 600 → 1,577 examples cut repetition loops from 8 to 1 and flagged answers from 30 to 15.
+- **For the on-device target, the fine-tuned Qwen3.5-0.8B is still the best choice:** the same or better behaviour at about a quarter of the RAM (0.96 GB) and 3.5× lower CPU latency (4.3 s). The pruned 4B is the option when a larger model's capacity is wanted within 4 GB.
+
+**Order of operations status:** steps 1–5 and 8 are done; the app interface, the HTML data-flow page and the write-ups are done. Remaining from the plan: the offline evaluation of the retry loop (step 6) on test_v2's saved passages (ranks 6–20), and optionally a 1-epoch 0.8B fine-tune and a context-length reduction (4,096 → 2,048 tokens) to cut RAM further.
+
+## 2026-11-26 10:53 — 50% pruning experiment: stall and restart
+
+- **Pruning (done):** 18 of 36 layers removed (layers 2, 16–21 and 24–34), so 18 layers remain. Beyond the deep block, it now cuts into early and middle layers.
+- **Healing stalled again** after its half-epoch checkpoint (validation loss 1.156 at epoch 0.5; 0.478 at the same point for the 25% model). For about 2.5 h the Python process sat at about 100% of one CPU core while the GPU showed 0% utilisation at about 2.5 W, i.e. idle power. This matches the earlier 4.5 h "stuck" run. Both happened while the machine was probably unattended, and the GPU returned to normal idle (16 W) as soon as the process was stopped.
+- **Likely cause:** Windows power management putting the laptop GPU into a low-power state under WSL, so CUDA waits forever. **Mitigation:** keep the laptop plugged in with sleep and display-off disabled during long GPU jobs, or set the NVIDIA power mode to "Prefer maximum performance".
+- Restarted healing (all 1,577 examples, 1 epoch), followed by export and GPU/CPU evaluation.
+
+## 2026-11-26 16:46 — 50% pruning + full healing (experiment)
+
+**Run:** 18 of 36 layers removed (2, 16–21, 24–34). Healed with QLoRA on all 1,577 examples for 1 epoch: **38.2 min, 4.2 GB VRAM**. Validation loss 1.155 (half epoch) → **0.960** (25%: 0.440; 33%: 0.846). GGUF Q4_K_M **1.41 GB**.
+
+**The stall is explained by power management:** with the new instrumentation (per-step `progress.log`, a SIGUSR1 stack dump, and `training/watchdog.sh`), the restarted run went through the half-epoch point that had stalled both unattended runs, with no stall. That supports the Windows GPU power-management explanation over a bug in the training code.
+
+| Qwen3-4B | Layers | File | CPU RAM | CPU prompt / gen tok/s | CPU latency | Behaviour | Exact refusal | Cites | Groundedness | hard_neg | gen | seed | partial | Flagged | GPU latency | VRAM |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Original | 36 | 2.50 GB | 4.67 GB | 44 / 9.0 | 21.8 s | 99% | 97% | 100% | 74% | 23/24 | 24/24 | 24/24 | 7/7 | 20 | 1.26 s | 3.19 GB |
+| **25% + healed (full)** | 27 | 1.95 GB | 3.61 GB | 59 / 11.5 | 15.3 s | **98%** | 100% | 100% | **91%** | 24/24 | 22/24 | 24/24 | 7/7 | **15** | 0.75 s | 2.53 GB |
+| 33% + healed (600) | 24 | 1.77 GB | 3.26 GB | 68 / 13.1 | 15.3 s | 90% | 100% | 94% | 66% | 24/24 | 21/24 | 22/24 | 3/7 | 42 | 0.72 s | 2.31 GB |
+| 50% + healed (full) | 18 | 1.41 GB | **2.55 GB** | 89 / 17.0 | **8.7 s** | **56%** | 89% | 100% | **49%** | 21/24 | **7/24** | **11/24** | 2/7 | 74 | 0.34 s | 1.87 GB |
+
+**What happens at 50%**
+- **Healing restores the format but not the comprehension.** Every answer is cited and refusals keep the exact wording, but the model **refuses most answerable questions** (gen 7/24, seed 11/24). When it does answer, it is often unsupported or incoherent (groundedness 49%), e.g. "Migraines occur in many people, but it is not necessarily the cause of migraine [2]. The sources do not say how much migranes occur in every person."
+- The efficiency gains are large: RAM −45% (2.55 GB), CPU latency −60% (8.7 s), generation +89% (17 tok/s). But the fine-tuned Qwen3.5-0.8B is better on both axes (0.96 GB, 4.3 s, 99% behaviour).
+
+**Pruning curve conclusion:** quality holds at 25% (the deep, redundant block 25–33), drops at 33% (once mid-network layers 16 and 20 go), and collapses at 50% (early and middle layers, including layer 2). **25% + full healing is the recommended pruned model.**
+
+## 2026-11-26 19:02 — New track: Qwen3.5-2B (branch `qwen35-2b`)
+
+**Motivation (user):** the fine-tuned 0.8B is accurate but its answers read like basic line extraction, while Qwen3-4B gives richer answers. Can a ~2B model get close to the 4B, with fine-tuning and pruning?
+
+**Baseline richness on test_v2 (GPU, v1 + normalization):**
+
+| Model | Behaviour | Cites | Groundedness | Words | Sentences | Distinct sources cited per answer | hard_neg | gen | Flagged |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.5-0.8B base | 94% | 12% | 82% | 45 | 1.7 | 0.4 | 17/24 | 24/24 | 79 |
+| Qwen3.5-0.8B fine-tuned | 99% | 100% | 92% | 59 | 3.1 | 2.0 | 24/24 | 23/24 | 7 |
+| **Qwen3.5-2B base** | 96% | 100% | 75% | **72** | **3.3** | **2.5** | 19/24 | 24/24 | 21 |
+| Qwen3-4B base | 99% | 100% | 74% | 79 | 3.8 | 2.7 | 23/24 | 24/24 | 20 |
+
+- The base 2B is already close to the 4B in answer richness (words, sentences, number of sources combined) and cites every answer. Its weakness is hard negatives (19/24).
+- Caveat: the training data caps answers at 2–4 sentences and 90 words (56 on average). Fine-tuning pulls answers towards that style; healing on it shortened the 4B's answers from 79 to 55 words. So 1 epoch is used, and answer length is a separate lever if richer answers are wanted.
+
+**Plan:**
+1. Fine-tune Qwen3.5-2B, 1 epoch (running, with the watchdog).
+2. **Block-prune** Qwen3.5-2B. Its 24 layers repeat [3 Gated-DeltaNet linear-attention + 1 full-attention], so `prune.py --block-size 4` scores and drops whole 4-layer blocks, keeping the pattern llama.cpp expects. `prune.py` now also handles multimodal checkpoints (`model.language_model.layers.N`, nested `text_config`).
+3. Fine-tune the pruned model (task fine-tuning and healing in one step).
+4. Compare 0.8B-ft, 2B-ft, 2B-pruned-ft, 4B-pruned-ft and 4B on quality, richness, RAM and CPU latency.
+
+## 2026-11-26 20:27 — Qwen3.5-2B results and blind LLM-judge evaluation (`results/judge-v1/`)
+
+**2B runs:**
+- **Fine-tune** (`qwen35-2b-ft-v1`): 1 epoch, all 1,577 examples, validation loss 0.257 → **0.248**, about 30 min.
+- **Block-pruned** (`qwen35-2b-pruned17`). Block influence per 4-layer block: 0–3 = 0.960, 4–7 = 0.291, **8–11 = 0.214 (dropped)**, 12–15 = 0.270, 16–19 = 0.216, 20–23 = 0.510. That leaves 20 layers. Fine-tuned on the full set: validation loss 0.323, GGUF 1.13 GB (only −11%, because the 248k-token embedding dominates at this size).
+
+**Judge method:** 10 Claude Opus 5.5 agents, **blind** (answers shuffled under letters A–H per item; the key is kept in `key.json`). All 114 test_v2 items × 8 models = **912 judgements**, rubric in `eval/JUDGE_SPEC.md`: faithfulness, citation accuracy, completeness, richness and fluency (1–5), plus whether the answer-or-refuse decision was correct.
+
+| Model | Decision correct | Faithfulness | Citation accuracy | Completeness | Richness | Fluency | **Mean** | Richness (answerable only) | Completeness (answerable only) |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.5-0.8B base | 95% | 4.27 | 2.38 | 3.94 | 2.77 | 4.85 | 3.64 | 2.74 | 3.58 |
+| Qwen3.5-0.8B fine-tuned | 99% | 4.67 | 4.71 | 4.61 | 3.43 | 4.82 | 4.45 | 3.64 | 4.42 |
+| Qwen3.5-2B base | 99% | 4.46 | 4.25 | 4.46 | 3.49 | 4.75 | 4.28 | 3.73 | 4.26 |
+| **Qwen3.5-2B fine-tuned** | 97% | **4.91** | **4.85** | 4.54 | 3.32 | **4.90** | **4.51** | 3.48 | 4.31 |
+| Qwen3.5-2B pruned 17% + fine-tuned | 96% | 4.66 | 4.57 | 4.08 | 2.88 | 4.58 | 4.15 | 2.82 | 3.64 |
+| **Qwen3-4B base** | 98% | 4.56 | 4.46 | **4.85** | **3.89** | 4.86 | **4.52** | **4.32** | **4.83** |
+| Qwen3-4B pruned 25% + healed | 98% | 4.68 | 4.66 | 4.40 | 3.11 | 4.54 | 4.28 | 3.16 | 4.12 |
+| Qwen3-4B pruned 50% + healed | 51% | 3.98 | 3.11 | 2.36 | 1.62 | 3.98 | 3.01 | 1.06 | 1.30 |
+
+**Findings**
+1. **The fine-tuned 2B ties the 4B base on overall judge score (4.51 vs 4.52)**, winning on faithfulness (4.91 vs 4.56) and citation accuracy (4.85 vs 4.46). It is the **most faithful model tested**.
+2. **The 4B base is still the richest and most complete** (richness 4.32 and completeness 4.83 on answerable items). Its judge notes show the cost: occasional invented details, e.g. *"invents triptans, triggers, preventive treatment"*.
+3. **Fine-tuning on our dataset trades richness for faithfulness in models that are already capable.** The 2B's richness fell from 3.73 to 3.48 (its answers went from 72 to 53 words); the 0.8B's rose from 2.74 to 3.64, because its base answers were bare. The training targets (2–4 sentences, mean 56 words) cap richness.
+4. **Pruning costs richness first.** The 4B at 25% drops from 4.32 to 3.16 richness while staying faithful (4.68), and the 2B at 17% drops from 3.48 to 2.82. Behaviour metrics hid this; the judge exposes it.
+5. **50% pruning collapses**, as the automatic metrics showed: 51% correct decisions and 31 "wrong refusal" notes.
+6. The judge's decision accuracy agrees closely with the automatic metric (e.g. 0.8B-ft 99/99%, 4B 98/99%, 50% 51/56%), which supports the automatic metric. The judge additionally catches invented facts, misattributed citations, self-contradicting answers and garbled text.
+
+**Recommendation for "a 2B close to the 4B":** use the **fine-tuned 2B**, which matches the 4B's overall quality and is more faithful. To also close the *richness* gap, the lever is the **training targets**: regenerate the answerable and partial answers in a richer style (3–5 sentences, about 80–120 words, combining 2–3 sources) and fine-tune the 2B on those.
+
+## 2026-11-26 20:30 — CPU cost vs judge quality (all candidate models)
+
+CPU = the deployment target: 8 threads, first 10 test_v2 items. Judge scores are from `results/judge-v1/` (all 114 items).
+
+| Model | File | CPU RAM | CPU prompt / gen tok/s | CPU latency | Judge mean | Faithfulness | Richness (answerable) |
+|---|---|---|---|---|---|---|---|
+| Qwen3.5-0.8B fine-tuned | 0.53 GB | 0.96 GB | 334 / 41.4 | **4.3 s** | 4.45 | 4.67 | 3.64 |
+| Qwen3.5-2B base | 1.28 GB | 1.95 GB | 139 / 19.4 | 11.6 s | 4.28 | 4.46 | 3.73 |
+| **Qwen3.5-2B fine-tuned** | 1.27 GB | **2.04 GB** | 153 / 21.4 | **9.1 s** | **4.51** | **4.91** | 3.48 |
+| Qwen3.5-2B pruned 17% + fine-tuned | 1.13 GB | 1.80 GB | 189 / 25.1 | 7.3 s | 4.15 | 4.66 | 2.82 |
+| Qwen3-4B pruned 25% + healed | 1.95 GB | 3.61 GB | 59 / 11.5 | 15.3 s | 4.28 | 4.68 | 3.16 |
+| Qwen3-4B base | 2.50 GB | 4.67 GB ❌ | 44 / 9.0 | 21.8 s | **4.52** | 4.56 | **4.32** |
+
+**Takeaway:** the **fine-tuned Qwen3.5-2B gives 4B-level overall quality (4.51 vs 4.52) at 44% of the 4B's RAM and 42% of its CPU latency**, and is the most faithful model tested. The 4B is still richer; closing that gap needs richer training targets, not a bigger model.

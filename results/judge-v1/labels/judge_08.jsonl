@@ -1,0 +1,96 @@
+{"item_id": "s0462-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-partial", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-partial", "label": "B", "faithfulness": 2, "citation_accuracy": 2, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "invents multimeter test, misattributed to [2]"}
+{"item_id": "s0462-partial", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-partial", "label": "D", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": true, "note": "garbled wrong definition, invented fire claim, wrong citation"}
+{"item_id": "s0462-partial", "label": "E", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; invents testing methods"}
+{"item_id": "s0462-partial", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-partial", "label": "G", "faithfulness": 2, "citation_accuracy": 2, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "definition miscited to [2]; invents test via symptoms"}
+{"item_id": "s0462-partial", "label": "H", "faithfulness": 3, "citation_accuracy": 3, "completeness": 3, "richness": 3, "fluency": 3, "decision_correct": true, "note": "invents tingling symptom; contradictory final refusal"}
+{"item_id": "s0462-seed", "label": "A", "faithfulness": 4, "citation_accuracy": 4, "completeness": 2, "richness": 2, "fluency": 3, "decision_correct": true, "note": "contradicts itself with refusal; thin coverage"}
+{"item_id": "s0462-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on answerable item"}
+{"item_id": "s0462-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-seed", "label": "E", "faithfulness": 4, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "grounding/arc faults are in [1], cited [5]"}
+{"item_id": "s0462-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0462-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0462-seed", "label": "H", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "last sentence cites [2] but content from [1]"}
+{"item_id": "q003", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q003", "label": "B", "faithfulness": 3, "citation_accuracy": 3, "completeness": 3, "richness": 2, "fluency": 1, "decision_correct": true, "note": "degenerate repetition of Earth's"}
+{"item_id": "q003", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on answerable item"}
+{"item_id": "q003", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q003", "label": "E", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; single sentence"}
+{"item_id": "q003", "label": "F", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "minutes/hours/days detail is from [3], cited [2][4]"}
+{"item_id": "q003", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q003", "label": "H", "faithfulness": 5, "citation_accuracy": 3, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "30 years cited to [1]; precipitation not in [3]"}
+{"item_id": "q016", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "'sellers charge more' is from [3], cited [1]"}
+{"item_id": "q016", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q016", "label": "C", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "unneeded gap claim; sources do mention Fed rates"}
+{"item_id": "q016", "label": "D", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "'economic growth' from [3] cited [1]; expectations underexplained"}
+{"item_id": "q016", "label": "E", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "expectations cited [5], which lacks it"}
+{"item_id": "q016", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q016", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; omits expectations"}
+{"item_id": "q016", "label": "H", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on answerable item"}
+{"item_id": "q012", "label": "A", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q012", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 2, "decision_correct": true, "note": "nonsensical meta sentence about sources"}
+{"item_id": "q012", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q012", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q012", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on answerable item"}
+{"item_id": "q012", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q012", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; last sentence drifts to benefits"}
+{"item_id": "q012", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; single source"}
+{"item_id": "q019", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good"}
+{"item_id": "q019", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q019", "label": "C", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "'stress of fatigue' slightly distorts source"}
+{"item_id": "q019", "label": "D", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": false, "note": "invented enzyme/dopamine claims, miscited [2]"}
+{"item_id": "q019", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q019", "label": "F", "faithfulness": 4, "citation_accuracy": 1, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations; overstates cognitive performance gains"}
+{"item_id": "q019", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q019", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q005", "label": "A", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "calls tingling early, contradicting [3]; repetitive"}
+{"item_id": "q005", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "lumps early and later symptoms; single source"}
+{"item_id": "q005", "label": "C", "faithfulness": 4, "citation_accuracy": 1, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations; 'develop gradually' unsupported"}
+{"item_id": "q005", "label": "D", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "'develop gradually' not in sources"}
+{"item_id": "q005", "label": "E", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 2, "decision_correct": false, "note": "cites [2] which lists no symptoms; repetitive"}
+{"item_id": "q005", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good; awkward 'more common' phrasing"}
+{"item_id": "q005", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q005", "label": "H", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "cites [2] which lists no symptoms"}
+{"item_id": "q000", "label": "A", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "OSA cause generalised; soft tissue detail from [5] cited [1]"}
+{"item_id": "q000", "label": "B", "faithfulness": 2, "citation_accuracy": 2, "completeness": 2, "richness": 1, "fluency": 3, "decision_correct": true, "note": "central cause given as all apnea, miscited [2]"}
+{"item_id": "q000", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "thin; odd gap statement"}
+{"item_id": "q000", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q000", "label": "E", "faithfulness": 4, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations; OSA causes stated as general"}
+{"item_id": "q000", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "falsely claims central cause missing"}
+{"item_id": "q000", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "repeats a sentence verbatim"}
+{"item_id": "q000", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; brief"}
+{"item_id": "q009", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "perihelion detail unexplained; little mechanism"}
+{"item_id": "q009", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "angle point is in [1], cited [2][3]"}
+{"item_id": "q009", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q009", "label": "D", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "23.5 not in [3]; distance point unexplained"}
+{"item_id": "q009", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on answerable item"}
+{"item_id": "q009", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'longer days' not in [3]"}
+{"item_id": "q009", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q009", "label": "H", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "fixed direction cited [2], only in [1]"}
+{"item_id": "q023", "label": "A", "faithfulness": 5, "citation_accuracy": 1, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q023", "label": "B", "faithfulness": 4, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "repetitive; heat-flow principle misapplied to mechanism"}
+{"item_id": "q023", "label": "C", "faithfulness": 3, "citation_accuracy": 2, "completeness": 2, "richness": 1, "fluency": 2, "decision_correct": true, "note": "miscited [2]; contradictory partial refusal"}
+{"item_id": "q023", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q023", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; brief"}
+{"item_id": "q023", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q023", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q023", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; cycle description incomplete"}
+{"item_id": "q021", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q021", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "unneeded gap claim; [3] gives steps"}
+{"item_id": "q021", "label": "C", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "unneeded gap claim; silicon is mentioned"}
+{"item_id": "q021", "label": "D", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q021", "label": "E", "faithfulness": 4, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "efficiency cited [2], which lacks it; 'efficient' editorial"}
+{"item_id": "q021", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good; brief"}
+{"item_id": "q021", "label": "G", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 1, "decision_correct": true, "note": "says DC used by appliances; miscited; garbled loop"}
+{"item_id": "q021", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}

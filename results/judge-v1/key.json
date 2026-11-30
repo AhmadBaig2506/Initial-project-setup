@@ -1,0 +1,1155 @@
+{
+ "run": "test-v2-0shot",
+ "models": [
+  "qwen3.5-0.8b",
+  "qwen35-08b-ft-v1-q4_k_m",
+  "qwen3.5-2b",
+  "qwen35-2b-ft-v1-q4_k_m",
+  "qwen35-2b-pruned17-ft-q4_k_m",
+  "qwen3-4b-instruct-2507",
+  "qwen3-4b-pruned25-healed-full-q4_k_m",
+  "qwen3-4b-pruned50-healed-full-q4_k_m"
+ ],
+ "key": {
+  "s0004-gen": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen3.5-2b",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0004-hard_neg": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0004-seed": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0039-gen": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0039-hard_neg": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0039-offtopic-s0047": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0039-offtopic-s0150": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0039-partial": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0039-seed": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-2b-ft-v1-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0047-gen": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0047-hard_neg": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0047-offtopic-s0370": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0047-seed": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0080-gen": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0080-hard_neg": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0080-seed": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0099-gen": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3.5-2b",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0099-hard_neg": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen35-2b-ft-v1-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0099-partial": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0099-seed": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0109-gen": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0109-hard_neg": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3.5-2b",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0109-seed": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3.5-2b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0128-gen": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0128-hard_neg": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen35-2b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-2b",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0128-offtopic-s0415": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0128-seed": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0150-gen": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0150-hard_neg": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0150-partial": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0150-seed": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3.5-2b"
+  },
+  "s0167-gen": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0167-hard_neg": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0167-seed": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0193-gen": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0193-hard_neg": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-2b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0193-seed": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0216-gen": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3.5-2b",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0216-hard_neg": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0216-offtopic-s0193": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3.5-2b"
+  },
+  "s0216-partial": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0216-seed": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3.5-2b",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0230-gen": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0230-hard_neg": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0230-offtopic-s0099": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0230-seed": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0241-gen": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0241-hard_neg": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0241-offtopic-s0425": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0241-seed": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0273-gen": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0273-hard_neg": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0273-partial": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0273-seed": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0295-gen": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0295-hard_neg": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3.5-2b",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0295-seed": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0301-gen": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0301-hard_neg": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0301-seed": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0334-gen": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0334-hard_neg": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-2b",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0334-seed": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0351-gen": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0351-hard_neg": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3.5-2b"
+  },
+  "s0351-offtopic-s0193": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0351-partial": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0351-seed": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0370-gen": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0370-hard_neg": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0370-seed": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0385-gen": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0385-hard_neg": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-instruct-2507",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "s0385-seed": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0415-gen": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0415-hard_neg": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0415-seed": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0425-gen": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0425-hard_neg": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0425-seed": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "s0448-gen": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "s0448-hard_neg": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "s0448-seed": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3.5-2b",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "s0462-gen": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "s0462-hard_neg": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3.5-2b",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "s0462-partial": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "s0462-seed": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-2b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "q003": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "q016": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned50-healed-full-q4_k_m"
+  },
+  "q012": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-ft-v1-q4_k_m"
+  },
+  "q019": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "q005": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "q000": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "q009": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "q023": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-2b-ft-v1-q4_k_m",
+   "E": "qwen35-2b-pruned17-ft-q4_k_m",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "q021": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3.5-2b",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "q020": {
+   "A": "qwen35-2b-pruned17-ft-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "u002": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "u004": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-2b"
+  },
+  "q004": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-08b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "q002": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-08b-ft-v1-q4_k_m",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "u000": {
+   "A": "qwen35-08b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "H": "qwen3.5-0.8b"
+  },
+  "q006": {
+   "A": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "q013": {
+   "A": "qwen3.5-2b",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "q022": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "C": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-instruct-2507",
+   "G": "qwen3.5-2b",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "q011": {
+   "A": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3.5-0.8b",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "u005": {
+   "A": "qwen3-4b-instruct-2507",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-2b-ft-v1-q4_k_m",
+   "D": "qwen35-2b-pruned17-ft-q4_k_m",
+   "E": "qwen3.5-2b",
+   "F": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "G": "qwen3.5-0.8b",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "q017": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "D": "qwen3.5-0.8b",
+   "E": "qwen3-4b-instruct-2507",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen35-08b-ft-v1-q4_k_m"
+  },
+  "q018": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-0.8b",
+   "C": "qwen3.5-2b",
+   "D": "qwen3-4b-instruct-2507",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen35-08b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen35-2b-pruned17-ft-q4_k_m"
+  },
+  "q010": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3.5-2b",
+   "E": "qwen35-2b-ft-v1-q4_k_m",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen3-4b-instruct-2507",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "q001": {
+   "A": "qwen35-2b-ft-v1-q4_k_m",
+   "B": "qwen3.5-2b",
+   "C": "qwen3.5-0.8b",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen35-08b-ft-v1-q4_k_m",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-pruned17-ft-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "q015": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3-4b-instruct-2507",
+   "C": "qwen3.5-2b",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "F": "qwen35-2b-pruned17-ft-q4_k_m",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-pruned25-healed-full-q4_k_m"
+  },
+  "u003": {
+   "A": "qwen3.5-0.8b",
+   "B": "qwen3.5-2b",
+   "C": "qwen35-2b-pruned17-ft-q4_k_m",
+   "D": "qwen35-08b-ft-v1-q4_k_m",
+   "E": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "F": "qwen35-2b-ft-v1-q4_k_m",
+   "G": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  },
+  "q014": {
+   "A": "qwen3.5-2b",
+   "B": "qwen35-2b-pruned17-ft-q4_k_m",
+   "C": "qwen35-08b-ft-v1-q4_k_m",
+   "D": "qwen3-4b-pruned25-healed-full-q4_k_m",
+   "E": "qwen3.5-0.8b",
+   "F": "qwen3-4b-pruned50-healed-full-q4_k_m",
+   "G": "qwen35-2b-ft-v1-q4_k_m",
+   "H": "qwen3-4b-instruct-2507"
+  }
+ }
+}

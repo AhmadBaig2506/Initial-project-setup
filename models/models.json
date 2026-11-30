@@ -28,5 +28,53 @@
     "file": "gemma-3-4b-it-Q4_K_M.gguf",
     "params": "4B",
     "notes": "Standard transformer; highest reported IFEval"
+  },
+  "qwen35-08b-ft-v1-q4_k_m": {
+    "repo": null,
+    "file": "qwen35-08b-ft-v1-q4_k_m.gguf",
+    "params": "Qwen3.5-0.8B",
+    "notes": "fine-tuned run qwen35-08b-ft-v1 (Q4_K_M); base Qwen/Qwen3.5-0.8B; see training/runs/qwen35-08b-ft-v1"
+  },
+  "qwen3-4b-pruned25-q4_k_m": {
+    "repo": null,
+    "file": "qwen3-4b-pruned25-q4_k_m.gguf",
+    "params": "qwen3-4b-pruned25 (pruned, not healed)",
+    "notes": "fine-tuned run qwen3-4b-pruned25 (Q4_K_M); base qwen3-4b-pruned25 (pruned, not healed)"
+  },
+  "qwen3-4b-pruned25-healed-q4_k_m": {
+    "repo": null,
+    "file": "qwen3-4b-pruned25-healed-q4_k_m.gguf",
+    "params": "pruned",
+    "notes": "fine-tuned run qwen3-4b-pruned25-healed (Q4_K_M); base training/runs/qwen3-4b-pruned25/pruned; see training/runs/qwen3-4b-pruned25-healed"
+  },
+  "qwen3-4b-pruned33-healed-q4_k_m": {
+    "repo": null,
+    "file": "qwen3-4b-pruned33-healed-q4_k_m.gguf",
+    "params": "pruned",
+    "notes": "fine-tuned run qwen3-4b-pruned33-healed (Q4_K_M); base training/runs/qwen3-4b-pruned33/pruned; see training/runs/qwen3-4b-pruned33-healed"
+  },
+  "qwen3-4b-pruned25-healed-full-q4_k_m": {
+    "repo": null,
+    "file": "qwen3-4b-pruned25-healed-full-q4_k_m.gguf",
+    "params": "pruned",
+    "notes": "fine-tuned run qwen3-4b-pruned25-healed-full (Q4_K_M); base training/runs/qwen3-4b-pruned25/pruned; see training/runs/qwen3-4b-pruned25-healed-full"
+  },
+  "qwen3-4b-pruned50-healed-full-q4_k_m": {
+    "repo": null,
+    "file": "qwen3-4b-pruned50-healed-full-q4_k_m.gguf",
+    "params": "pruned",
+    "notes": "fine-tuned run qwen3-4b-pruned50-healed-full (Q4_K_M); base training/runs/qwen3-4b-pruned50/pruned; see training/runs/qwen3-4b-pruned50-healed-full"
+  },
+  "qwen35-2b-ft-v1-q4_k_m": {
+    "repo": null,
+    "file": "qwen35-2b-ft-v1-q4_k_m.gguf",
+    "params": "Qwen3.5-2B",
+    "notes": "fine-tuned run qwen35-2b-ft-v1 (Q4_K_M); base Qwen/Qwen3.5-2B; see training/runs/qwen35-2b-ft-v1"
+  },
+  "qwen35-2b-pruned17-ft-q4_k_m": {
+    "repo": null,
+    "file": "qwen35-2b-pruned17-ft-q4_k_m.gguf",
+    "params": "pruned",
+    "notes": "fine-tuned run qwen35-2b-pruned17-ft (Q4_K_M); base training/runs/qwen35-2b-pruned17/pruned; see training/runs/qwen35-2b-pruned17-ft"
   }
 }

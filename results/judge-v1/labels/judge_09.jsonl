@@ -1,0 +1,96 @@
+{"item_id": "q020", "label": "A", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "correct definition then contradictory refusal sentence"}
+{"item_id": "q020", "label": "B", "faithfulness": 3, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "conflates Earth's infrared release with glass greenhouse analogy"}
+{"item_id": "q020", "label": "C", "faithfulness": 2, "citation_accuracy": 2, "completeness": 2, "richness": 1, "fluency": 2, "decision_correct": true, "note": "tautological, garbled, odd refusal sentence"}
+{"item_id": "q020", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good"}
+{"item_id": "q020", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "three redundant restatements of the definition"}
+{"item_id": "q020", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q020", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q020", "label": "H", "faithfulness": 3, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "no citations; says infrared comes from the sun"}
+{"item_id": "u002", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u002", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u004", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q004", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q004", "label": "B", "faithfulness": 5, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "single uncited sentence"}
+{"item_id": "q004", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q004", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good, slightly redundant"}
+{"item_id": "q004", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q004", "label": "F", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "q004", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q004", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good but thin"}
+{"item_id": "q002", "label": "A", "faithfulness": 3, "citation_accuracy": 2, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "decorative citations; distorts violet explanation; white sky overgeneralised"}
+{"item_id": "q002", "label": "B", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "white-sky claim lacks horizon context; off-topic sea colour"}
+{"item_id": "q002", "label": "C", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "correct start then contradictory refusal sentence"}
+{"item_id": "q002", "label": "D", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "falsely says sources don't explain why not violet"}
+{"item_id": "q002", "label": "E", "faithfulness": 5, "citation_accuracy": 2, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "scattering cited to [2], which does not support it"}
+{"item_id": "q002", "label": "F", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "q002", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "includes off-topic sea colour"}
+{"item_id": "q002", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u000", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q006", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good, single source"}
+{"item_id": "q006", "label": "B", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "q006", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good, single source"}
+{"item_id": "q006", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q006", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "stray decorative citation line at end"}
+{"item_id": "q006", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q006", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q006", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good but thin"}
+{"item_id": "q013", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q013", "label": "B", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "bone benefits in [4] refer to exercise generally, not walking"}
+{"item_id": "q013", "label": "C", "faithfulness": 2, "citation_accuracy": 3, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "repetitive; BMD increase claim contradicts [4] on walking"}
+{"item_id": "q013", "label": "D", "faithfulness": 3, "citation_accuracy": 4, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "BMD increase attributed to walking; [4] doubts it"}
+{"item_id": "q013", "label": "E", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled repetition, unsupported claims"}
+{"item_id": "q013", "label": "F", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "bone benefits overattributed to walking"}
+{"item_id": "q013", "label": "G", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "chronic disease cited [2] not [1]; bone overattributed"}
+{"item_id": "q013", "label": "H", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "bone benefits overattributed to walking"}
+{"item_id": "q022", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "plate-boundary claim cited [1] but from [2]"}
+{"item_id": "q022", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q022", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "q022", "label": "D", "faithfulness": 3, "citation_accuracy": 4, "completeness": 2, "richness": 1, "fluency": 3, "decision_correct": true, "note": "one correct sentence then contradictory refusal"}
+{"item_id": "q022", "label": "E", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q022", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q022", "label": "G", "faithfulness": 3, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "wrongly says intraplate quakes occur in Ring of Fire"}
+{"item_id": "q022", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good, somewhat repetitive"}
+{"item_id": "q011", "label": "A", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 2, "decision_correct": true, "note": "miscited, invented matrix detail, contradictory refusal"}
+{"item_id": "q011", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q011", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q011", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good, single source"}
+{"item_id": "q011", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "first two sentences cite wrong sources"}
+{"item_id": "q011", "label": "F", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "q011", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good, single source"}
+{"item_id": "q011", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good, single source"}
+{"item_id": "u005", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "u005", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q017", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q017", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 4, "decision_correct": true, "note": "polyp claim loosely supported by [3]"}
+{"item_id": "q017", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q017", "label": "D", "faithfulness": 4, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "no citations; garbled 'fringing barriers'"}
+{"item_id": "q017", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "q017", "label": "F", "faithfulness": 1, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled, contradicts source on soft coral, wrong citations"}
+{"item_id": "q017", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good but omits barrier and atoll detail"}
+{"item_id": "q017", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}

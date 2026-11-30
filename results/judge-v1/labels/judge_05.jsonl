@@ -1,0 +1,96 @@
+{"item_id": "s0241-offtopic-s0425", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-offtopic-s0425", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-seed", "label": "A", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 2, "decision_correct": true, "note": "garbled, repetitive, cites [3] for [4] content, self-contradicting"}
+{"item_id": "s0241-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "cites [3] for privacy limits; omits identity verification"}
+{"item_id": "s0241-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0241-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "accurate but single-source; omits protected data types"}
+{"item_id": "s0241-seed", "label": "E", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "TLS expansion outside sources; ISP interception loosely attributed"}
+{"item_id": "s0241-seed", "label": "F", "faithfulness": 4, "citation_accuracy": 1, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "no citations; overstates 'only legitimate websites'"}
+{"item_id": "s0241-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "accurate but single-source"}
+{"item_id": "s0241-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "omits certificate mechanism"}
+{"item_id": "s0273-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-gen", "label": "D", "faithfulness": 2, "citation_accuracy": 3, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "misstates US 16-ton figure as average person 'spends'"}
+{"item_id": "s0273-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "awkward phrasing"}
+{"item_id": "s0273-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; omits US figure"}
+{"item_id": "s0273-gen", "label": "H", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "'varies by country' loosely inferred from [2]"}
+{"item_id": "s0273-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "D", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 2, "decision_correct": false, "note": "invented nonsensical answer on unanswerable item"}
+{"item_id": "s0273-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-partial", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "flags gap but ends with contradictory refusal line"}
+{"item_id": "s0273-partial", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-partial", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good content, ends with contradictory refusal line"}
+{"item_id": "s0273-partial", "label": "D", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "CFCs cited to [1] but come from [3]"}
+{"item_id": "s0273-partial", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "refusal on partial item; definition was available"}
+{"item_id": "s0273-partial", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "does not flag missing offsetting information"}
+{"item_id": "s0273-partial", "label": "G", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": false, "note": "invents carbon offsetting explanation; no citations"}
+{"item_id": "s0273-partial", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "third sentence tangential"}
+{"item_id": "s0273-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-seed", "label": "D", "faithfulness": 4, "citation_accuracy": 3, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "last sentence overreaches and misattributed to [2]"}
+{"item_id": "s0273-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "CFCs cited to [1] but come from [3]"}
+{"item_id": "s0273-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0273-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0273-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0295-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'when traffic allows' is from [4], cited [3]"}
+{"item_id": "s0295-gen", "label": "C", "faithfulness": 3, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "misreads sensor role; completes truncated [3] sentence"}
+{"item_id": "s0295-gen", "label": "D", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "wrongly limits slowing/accelerating to sophisticated systems"}
+{"item_id": "s0295-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good, slightly repetitive"}
+{"item_id": "s0295-gen", "label": "F", "faithfulness": 4, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "no citations; says 'following vehicle' instead of vehicle ahead"}
+{"item_id": "s0295-gen", "label": "G", "faithfulness": 2, "citation_accuracy": 2, "completeness": 3, "richness": 2, "fluency": 2, "decision_correct": true, "note": "garbled term 'Autroponic'; invented stopping claim cited [2]"}
+{"item_id": "s0295-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "'sensors, cameras or both' is [3], cited [2]"}
+{"item_id": "s0295-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "clutch claim cited [5] but comes from [1]"}
+{"item_id": "s0295-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "relieves-driver claim cited [1] but is in [5]"}
+{"item_id": "s0295-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-seed", "label": "D", "faithfulness": 2, "citation_accuracy": 1, "completeness": 3, "richness": 3, "fluency": 4, "decision_correct": true, "note": "no citations; 'may reduce fuel efficiency' contradicts sources"}
+{"item_id": "s0295-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-seed", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "infers 'road conditions' from truncated [5]"}
+{"item_id": "s0295-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0295-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal on answerable item"}
+{"item_id": "s0301-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-gen", "label": "B", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "incoherent, repetitive nonsense"}
+{"item_id": "s0301-gen", "label": "C", "faithfulness": 3, "citation_accuracy": 2, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "invents 'keystone supports a portion'; voussoirs misattributed to [3]"}
+{"item_id": "s0301-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "voussoirs and closing claims cited [3] but are in [4]"}
+{"item_id": "s0301-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 2, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "voussoir claim attributed to [3]; it is in [4]"}
+{"item_id": "s0301-gen", "label": "F", "faithfulness": 3, "citation_accuracy": 3, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "[2] claim and 'stabilizing role' not in sources"}
+{"item_id": "s0301-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "tied-arch sentence irrelevant"}
+{"item_id": "s0301-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "no citations"}
+{"item_id": "s0301-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "abutment load path cited [1] but is in [5]"}
+{"item_id": "s0301-seed", "label": "D", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "claims steel performs well in compression; not in sources"}
+{"item_id": "s0301-seed", "label": "E", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": true, "note": "incoherent, repetitive nonsense"}
+{"item_id": "s0301-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0301-seed", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "keystone sentence tangential"}
+{"item_id": "s0301-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}

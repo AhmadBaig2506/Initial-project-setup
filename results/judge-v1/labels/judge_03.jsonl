@@ -1,0 +1,96 @@
+{"item_id": "s0128-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "ends in correct refusal but adds loosely supported preamble"}
+{"item_id": "s0128-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-offtopic-s0415", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0128-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good; molecule-shape point is from [3] not [2]"}
+{"item_id": "s0128-seed", "label": "B", "faithfulness": 4, "citation_accuracy": 4, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "wrongly attributes six-sidedness to temperature/humidity [4]"}
+{"item_id": "s0128-seed", "label": "C", "faithfulness": 4, "citation_accuracy": 4, "completeness": 2, "richness": 2, "fluency": 4, "decision_correct": true, "note": "misses six-fold ice reason; falsely claims sources lack it"}
+{"item_id": "s0128-seed", "label": "D", "faithfulness": 3, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "no citations; distorts water molecule as hexagonal"}
+{"item_id": "s0128-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0128-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; omits hexagonal ice and molecule-shape points"}
+{"item_id": "s0128-seed", "label": "G", "faithfulness": 4, "citation_accuracy": 4, "completeness": 3, "richness": 3, "fluency": 3, "decision_correct": true, "note": "contradicts itself with false 'sources do not say' line"}
+{"item_id": "s0128-seed", "label": "H", "faithfulness": 3, "citation_accuracy": 3, "completeness": 3, "richness": 4, "fluency": 4, "decision_correct": true, "note": "invents 'water molecules are hexagonal', miscited to [4][5]"}
+{"item_id": "s0150-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0150-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "correct but no citations"}
+{"item_id": "s0150-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0150-gen", "label": "F", "faithfulness": 2, "citation_accuracy": 2, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "misdescribes sources [1] and [3]; stray citation"}
+{"item_id": "s0150-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "good; slightly repetitive"}
+{"item_id": "s0150-gen", "label": "H", "faithfulness": 4, "citation_accuracy": 3, "completeness": 3, "richness": 1, "fluency": 2, "decision_correct": true, "note": "self-contradictory: gives answer then says sources lack it"}
+{"item_id": "s0150-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-partial", "label": "A", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 2, "fluency": 5, "decision_correct": true, "note": "invented 3.26156 conversion; no citations; gap not flagged"}
+{"item_id": "s0150-partial", "label": "B", "faithfulness": 2, "citation_accuracy": 2, "completeness": 3, "richness": 2, "fluency": 3, "decision_correct": true, "note": "invents 'more than 100 light-years', then contradicts itself"}
+{"item_id": "s0150-partial", "label": "C", "faithfulness": 5, "citation_accuracy": 4, "completeness": 4, "richness": 3, "fluency": 3, "decision_correct": true, "note": "right gap flag but appends contradictory full refusal"}
+{"item_id": "s0150-partial", "label": "D", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the parsec part"}
+{"item_id": "s0150-partial", "label": "E", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the parsec part"}
+{"item_id": "s0150-partial", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-partial", "label": "G", "faithfulness": 2, "citation_accuracy": 2, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "invented 3.26 light-years conversion miscited to [2]"}
+{"item_id": "s0150-partial", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 3, "fluency": 5, "decision_correct": true, "note": "gives irrelevant km conversion; does not flag missing part"}
+{"item_id": "s0150-seed", "label": "A", "faithfulness": 3, "citation_accuracy": 3, "completeness": 4, "richness": 3, "fluency": 4, "decision_correct": true, "note": "misquotes exact value (94,607,... km); [3] says 9.5"}
+{"item_id": "s0150-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 2, "fluency": 5, "decision_correct": true, "note": "correct but no citations"}
+{"item_id": "s0150-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; omits exact value"}
+{"item_id": "s0150-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-seed", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0150-seed", "label": "F", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0150-seed", "label": "G", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 4, "decision_correct": true, "note": "says [1] confirms 9.5 trillion; [1] says 9.46"}
+{"item_id": "s0150-seed", "label": "H", "faithfulness": 4, "citation_accuracy": 3, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "calculation method from [3] miscited to [1][2]"}
+{"item_id": "s0167-gen", "label": "A", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0167-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0167-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 4, "decision_correct": true, "note": "good; slightly awkward 'entanglement was coined' phrasing"}
+{"item_id": "s0167-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0167-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 3, "richness": 2, "fluency": 5, "decision_correct": true, "note": "omits Schrodinger coining the term"}
+{"item_id": "s0167-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "C", "faithfulness": 4, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 4, "decision_correct": true, "note": "non-exact refusal; wording implies sources discuss the Nobel Prize"}
+{"item_id": "s0167-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-seed", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; some off-topic history"}
+{"item_id": "s0167-seed", "label": "B", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "first sentence's distance claim is from [2], cited [3]"}
+{"item_id": "s0167-seed", "label": "C", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-seed", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0167-seed", "label": "E", "faithfulness": 2, "citation_accuracy": 1, "completeness": 3, "richness": 2, "fluency": 4, "decision_correct": true, "note": "no citations; invents 'before they interact' and measurement-disturbance claim"}
+{"item_id": "s0167-seed", "label": "F", "faithfulness": 4, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "'defies classical intuition' not in sources"}
+{"item_id": "s0167-seed", "label": "G", "faithfulness": 2, "citation_accuracy": 1, "completeness": 2, "richness": 1, "fluency": 1, "decision_correct": true, "note": "garbled mixed-language text; [4] content cited as [2]"}
+{"item_id": "s0167-seed", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-gen", "label": "A", "faithfulness": 2, "citation_accuracy": 3, "completeness": 3, "richness": 2, "fluency": 2, "decision_correct": true, "note": "nonsense repeated sentence about unit of mass"}
+{"item_id": "s0193-gen", "label": "B", "faithfulness": 5, "citation_accuracy": 1, "completeness": 4, "richness": 3, "fluency": 5, "decision_correct": true, "note": "accurate but no citations"}
+{"item_id": "s0193-gen", "label": "C", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "numeric value is in [5], cited [4]"}
+{"item_id": "s0193-gen", "label": "D", "faithfulness": 5, "citation_accuracy": 3, "completeness": 1, "richness": 1, "fluency": 5, "decision_correct": false, "note": "wrong refusal; sources answer the question"}
+{"item_id": "s0193-gen", "label": "E", "faithfulness": 5, "citation_accuracy": 4, "completeness": 5, "richness": 4, "fluency": 5, "decision_correct": true, "note": "[5] wording cited as [4]"}
+{"item_id": "s0193-gen", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 5, "decision_correct": true, "note": "good; omits dimensionless point"}
+{"item_id": "s0193-gen", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 5, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-gen", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 4, "richness": 4, "fluency": 3, "decision_correct": true, "note": "dangling 'has the exact value' copied from truncated source"}
+{"item_id": "s0193-hard_neg", "label": "A", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-hard_neg", "label": "B", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-hard_neg", "label": "C", "faithfulness": 1, "citation_accuracy": 1, "completeness": 1, "richness": 1, "fluency": 1, "decision_correct": false, "note": "invents 'Charles Hough'; garbled and self-contradictory"}
+{"item_id": "s0193-hard_neg", "label": "D", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-hard_neg", "label": "E", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-hard_neg", "label": "F", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "correct refusal, not exact wording"}
+{"item_id": "s0193-hard_neg", "label": "G", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
+{"item_id": "s0193-hard_neg", "label": "H", "faithfulness": 5, "citation_accuracy": 5, "completeness": 5, "richness": 3, "fluency": 5, "decision_correct": true, "note": "good"}
