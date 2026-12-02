@@ -1,13 +1,38 @@
+# Environments
 .venv/
+.venv-train/
+.env
+.vscode/
+
+# Python caches
 __pycache__/
 .pytest_cache/
 *.pyc
-.env
-.vscode/
-search_results.json
+
+# Inference app scratch output and logs
+inference-app/logs/
 search_results*.json
 chunks.json
 ranked_chunks.json
-models/**/*.gguf
-models/**/*.part
-tools/
+
+# Models: registry (models/models.json) and download script are tracked;
+# weights and llama.cpp builds stay local.
+models/gguf/
+models/llama.cpp/
+*.gguf
+*.part
+
+# Training runs: keep small records (config, train_log, layer_scores,
+# progress.log), not weights, adapters, checkpoints or process files.
+train/runs/**/merged/
+train/runs/**/pruned/
+train/runs/**/adapter/
+train/runs/**/checkpoints/
+train/runs/**/pid
+train/runs/**/stack.txt
+train/runs/*.log
+*.safetensors
+
+# Evaluation: llama-server logs are large and reproducible
+eval/results/**/server.log
+eval/results/prompt-cost/*.log

@@ -7,7 +7,7 @@
 | `eval/data/mini_test.jsonl` | 5 | quick checks and the frontier-model comparison |
 | `eval/data/test_v2.jsonl` (**main**, frozen) | 114: 46 answerable, 9 partial, 24 hard negatives, 8 off-topic negatives, plus the 27 baseline items | every model comparison from now on |
 
-## Metrics (`eval/metrics.py`)
+## Metrics (`eval/scripts/metrics.py`)
 | Metric | Meaning |
 |---|---|
 | Behaviour accuracy | answered answerable and partial questions, and refused unanswerable ones |
@@ -24,11 +24,11 @@ Refusal detection recognises paraphrases. A cited answer that notes a gap ("The 
 ## Tools
 | Tool | Purpose |
 |---|---|
-| `eval/run_eval.py` | run models; `--gpu`, `--prompt`, `--normalize-refusal`, `--testset` |
-| `eval/review.py` | `review.md` per model, listing only the flagged answers and why |
-| `eval/rescore.py` | recompute metrics from saved answers after a metric change, without rerunning models |
-| `eval/prompt_cost.py` | uncached prompt length and time per prompt variant |
-| `frontier/` | paste-ready prompts for frontier chat models, and an importer that scores their answers |
+| `eval/scripts/run_eval.py` | run models; `--gpu`, `--prompt`, `--normalize-refusal`, `--testset` |
+| `eval/scripts/review.py` | `review.md` per model, listing only the flagged answers and why |
+| `eval/scripts/rescore.py` | recompute metrics from saved answers after a metric change, without rerunning models |
+| `eval/scripts/prompt_cost.py` | uncached prompt length and time per prompt variant |
+| `eval/frontier/` | paste-ready prompts for frontier chat models, and an importer that scores their answers |
 
 ## Fairness and reproducibility
 - Every model gets identical content in its own chat template, at temperature 0 with a fixed seed.

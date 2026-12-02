@@ -4,17 +4,17 @@
 Qwen3-4B-Instruct-2507 has the best behaviour (99% right decisions on test_v2, 100% citations) but needs **4.78 GB of RAM and about 34 s per answer on the CPU**. Pruning layers makes it smaller and faster; "healing" (a short fine-tune afterwards) recovers the quality lost.
 
 ## Method
-1. **Score layers** (`training/prune.py`). Load the model in 4-bit on the GPU and run 64 training examples through it. For each of the 36 decoder layers, compute its **Block Influence**: BI = 1 − mean cosine similarity between the layer's input and output hidden states (ShortGPT). A low BI means the layer barely changes its input, so it is cheap to remove.
+1. **Score layers** (`train/scripts/prune.py`). Load the model in 4-bit on the GPU and run 64 training examples through it. For each of the 36 decoder layers, compute its **Block Influence**: BI = 1 − mean cosine similarity between the layer's input and output hidden states (ShortGPT). A low BI means the layer barely changes its input, so it is cheap to remove.
 2. **Remove layers.** Drop the lowest-BI 25% (9 layers), never the first or last. This is done by streaming the safetensors shards and renumbering the layers, so the 8 GB bf16 model never has to fit in WSL's 7 GB of RAM.
 3. **Heal.** QLoRA fine-tune (4-bit base, LoRA r=16) on the same training data, then a streaming merge of the LoRA weights into the bf16 shards.
 4. **Export** to GGUF Q4_K_M and evaluate: RAM, latency, test_v2 quality.
 5. **Adjust.** Choose the next pruning amount based on the results at 25%.
 
 ```bash
-training/.venv/bin/python training/prune.py --name qwen3-4b-pruned25 --drop-frac 0.25
-training/.venv/bin/python training/finetune.py --name qwen3-4b-pruned25-healed \
-    --model training/runs/qwen3-4b-pruned25/pruned --load-4bit --grad-checkpointing --epochs 2
-training/.venv/bin/python training/export.py --run qwen3-4b-pruned25-healed
+.venv-train/bin/python train/scripts/prune.py --name qwen3-4b-pruned25 --drop-frac 0.25
+.venv-train/bin/python train/scripts/finetune.py --name qwen3-4b-pruned25-healed \
+    --model train/runs/qwen3-4b-pruned25/pruned --load-4bit --grad-checkpointing --epochs 2
+.venv-train/bin/python train/scripts/export.py --run qwen3-4b-pruned25-healed
 ```
 
 ## Variants compared
@@ -94,4 +94,4 @@ Healing (38 min, validation loss 0.960) brings back the output *format*: 100% ci
 **The pruning curve:** quality holds at 25% (removing the redundant deep block), degrades at 33% (once mid-network layers go), and collapses at 50% (early layers such as layer 2 go too). Healing data cannot replace removed capacity.
 
 ### Engineering note: GPU stalls
-Two long healing runs stalled while the machine was unattended. Python sat at 100% of one CPU core while the GPU was at 0% and idle power, which looks like the Windows/WSL GPU power state. The 50% run finished normally once restarted with the user present. Training now writes a per-step `progress.log`, dumps its Python stack on `SIGUSR1`, and is monitored by `training/watchdog.sh` (it dumps the stack and exits if there is no progress for 10 min). For long jobs: keep the laptop plugged in, disable sleep, and set the NVIDIA power mode to "Prefer maximum performance".
+Two long healing runs stalled while the machine was unattended. Python sat at 100% of one CPU core while the GPU was at 0% and idle power, which looks like the Windows/WSL GPU power state. The 50% run finished normally once restarted with the user present. Training now writes a per-step `progress.log`, dumps its Python stack on `SIGUSR1`, and is monitored by `train/scripts/watchdog.sh` (it dumps the stack and exits if there is no progress for 10 min). For long jobs: keep the laptop plugged in, disable sleep, and set the NVIDIA power mode to "Prefer maximum performance".

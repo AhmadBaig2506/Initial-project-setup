@@ -1,6 +1,6 @@
 # Project write-ups
 
-One short write-up per stage of the project, written as the work happened. They cover what was done and why, the commands used, the results, resource use, and sample outputs. Together they form the basis of the final report. The detailed, dated log is in [`results/PROGRESS.md`](../../results/PROGRESS.md), and a visual map of the data and file flow is in [`docs/project_flow.html`](../project_flow.html).
+One short write-up per stage of the project, written as the work happened. They cover what was done and why, the commands used, the results, resource use, and sample outputs. Together they form the basis of the final report. The detailed, dated log is in [`docs/PROGRESS.md`](../PROGRESS.md), and a visual map of the data and file flow is in [`docs/project_flow.html`](../project_flow.html).
 
 | # | Stage | Status |
 |---|---|---|
@@ -36,4 +36,4 @@ One short write-up per stage of the project, written as the work happened. They 
 | Qwen3-4B pruned 25% + healed | 3.61 GB | 15.3 s | 4.28 | 4.68 | 3.16 |
 | Qwen3-4B pruned 50% + healed | 2.55 GB | 8.7 s | 3.01 | 3.98 | 1.06 |
 
-Method and per-model notes: [`results/judge-v1/report.md`](../../results/judge-v1/report.md); rubric: [`eval/JUDGE_SPEC.md`](../../eval/JUDGE_SPEC.md).
+Method and per-model notes: [`eval/results/judge-v1/report.md`](../../eval/results/judge-v1/report.md); rubric: [`eval/judge/JUDGE_SPEC.md`](../../eval/judge/JUDGE_SPEC.md).

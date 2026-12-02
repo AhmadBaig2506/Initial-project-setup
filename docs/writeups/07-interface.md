@@ -2,7 +2,7 @@
 
 ## The app (`app.py`, Streamlit)
 ```bash
-streamlit run app.py
+streamlit run inference-app/app.py
 ```
 | Area | Content |
 |---|---|
@@ -54,5 +54,5 @@ Question ─► search + extract + BM25 (top 20 kept)
 
 ## Command line
 ```bash
-python agent.py "Who first discovered REM sleep?" --model qwen3.5-0.8b --agentic [--gpu]
+python inference-app/agent.py "Who first discovered REM sleep?" --model qwen3.5-0.8b --agentic [--gpu]
 ```

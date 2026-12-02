@@ -9,19 +9,19 @@ seed_questions.jsonl ──► retrieve.py ──► raw/<topic>.json ──► 
  (480 Qs, 24 domains)    (search, extract,   (top-20 ranked         (split by topic,            (topics + sources,
                           BM25 top 20)        passages)              stratified by domain)       for labellers)
                                                                                                      │
-                     data/train.jsonl ◄── build_dataset.py ◄── labels/batch_NN.jsonl ◄── Opus 5.5 labelling agents
-                     data/val.jsonl        (validate, add          (seed / gen / hard_neg /       (follow SPEC.md)
+                     train/data/train.jsonl ◄── build_dataset.py ◄── labels/batch_NN.jsonl ◄── Opus 5.5 labelling agents
+                     train/data/val.jsonl        (validate, add          (seed / gen / hard_neg /       (follow SPEC.md)
                      eval/data/test_v2      off-topic negatives)    partial items)
 ```
 
 | Step | File | What it does |
 |---|---|---|
-| 1 | `datagen/seed_questions.jsonl` | 480 questions (20 in each of 24 domains), written by an Opus 5.5 agent. Test-set topics are excluded. |
-| 2 | `datagen/retrieve.py` | Runs the **app's own pipeline** (DuckDuckGo/Bing search, trafilatura extraction, BM25) and saves the top **20** passages per question. Resumable. 3 parallel workers. |
-| 3 | `datagen/make_label_batches.py` | Splits topics into test (1 per domain), val (1 per domain) and train. Writes batches of 20 topics (6 for test, which also show sources 6–20). |
-| 4 | `datagen/SPEC.md` | Labelling rules, identical to the model's rules, plus the item types and output format. |
+| 1 | `train/data-generation/seed_questions.jsonl` | 480 questions (20 in each of 24 domains), written by an Opus 5.5 agent. Test-set topics are excluded. |
+| 2 | `train/data-generation/retrieve.py` | Runs the **app's own pipeline** (DuckDuckGo/Bing search, trafilatura extraction, BM25) and saves the top **20** passages per question. Resumable. 3 parallel workers. |
+| 3 | `train/data-generation/make_label_batches.py` | Splits topics into test (1 per domain), val (1 per domain) and train. Writes batches of 20 topics (6 for test, which also show sources 6–20). |
+| 4 | `train/data-generation/SPEC.md` | Labelling rules, identical to the model's rules, plus the item types and output format. |
 | 5 | Opus 5.5 agents | One agent per batch writes JSONL labels and runs a self-check. 27 batches. |
-| 6 | `datagen/build_dataset.py` | Validates every item, adds scripted off-topic negatives, and writes the splits. |
+| 6 | `train/data-generation/build_dataset.py` | Validates every item, adds scripted off-topic negatives, and writes the splits. |
 
 ## Item types (per topic)
 | Type | Question | Label |

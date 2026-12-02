@@ -4,7 +4,7 @@
 Measure how well each model follows the grounding rules before any training, and test the cheap fixes: prompt examples and refusal normalization.
 
 ## Method
-`eval/run_eval.py` starts `llama-server` for each model and runs every test item at temperature 0 with fixed passages, so there is no live search during evaluation. It scores each answer with `eval/metrics.py` and writes, per model:
+`eval/scripts/run_eval.py` starts `llama-server` for each model and runs every test item at temperature 0 with fixed passages, so there is no live search during evaluation. It scores each answer with `eval/scripts/metrics.py` and writes, per model:
 - `answers.jsonl`: every answer, its scores, the exact rendered prompt, token counts and timings
 - `prompts.md`: the same prompts and answers in readable form
 - `review.md`: only the flagged answers, each with the reason
@@ -14,9 +14,9 @@ Measure how well each model follows the grounding rules before any training, and
 It also writes `summary.md` and `summary.csv` for the run. Metric definitions are in [06-evaluation.md](06-evaluation.md).
 
 ```bash
-python eval/run_eval.py --run baseline --models qwen3.5-0.8b granite-4.0-h-1b qwen3-4b-instruct-2507
-python eval/run_eval.py --run fewshot-5 --gpu --prompt v5-5shot --normalize-refusal
-python eval/prompt_cost.py --gpu        # token and time cost of each prompt variant
+python eval/scripts/run_eval.py --run baseline --models qwen3.5-0.8b granite-4.0-h-1b qwen3-4b-instruct-2507
+python eval/scripts/run_eval.py --run fewshot-5 --gpu --prompt v5-5shot --normalize-refusal
+python eval/scripts/prompt_cost.py --gpu        # token and time cost of each prompt variant
 ```
 
 ## 2.1 Baseline (27 questions, CPU, prompt `v1`)

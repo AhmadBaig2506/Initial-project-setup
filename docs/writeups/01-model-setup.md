@@ -23,19 +23,19 @@ After the first benchmarks, the project focused on **Qwen3.5-0.8B, Granite-4.0-H
 ## Inference engine
 - **llama.cpp, pinned to build `b12314`**, using its `llama-server` with an OpenAI-compatible API.
 - We chose it over the `llama-cpp-python` bindings because those lag behind llama.cpp, and Qwen3.5 and Granite-H need recent architecture support.
-- There are two builds of the same version: CPU (`tools/llama.cpp/`, the deployment target) and CUDA 13.5 (`tools/llama.cpp-cuda/`, for fast experiments).
+- There are two builds of the same version: CPU (`models/llama.cpp/cpu/`, the deployment target) and CUDA 13.5 (`models/llama.cpp/cuda/`, for fast experiments).
 - Each model runs with its own chat template (`--jinja`). Qwen's "thinking" mode is switched off through `chat_template_kwargs`.
 
 ## Files
 | File | Purpose |
 |---|---|
 | `models/models.json` | model registry: Hugging Face repo, GGUF file, notes. Fine-tuned and pruned models are added here automatically. |
-| `models/<name>/*.gguf` | weights (git-ignored) |
-| `scripts/download_models.py` | downloads the GGUFs and the llama.cpp binaries |
+| `models/gguf/<name>/*.gguf` | weights (git-ignored) |
+| `models/download_models.py` | downloads the GGUFs and the llama.cpp binaries |
 | `prompts.py` | the single prompt used everywhere (app, data generation, training, evaluation) |
 
 ```bash
-python scripts/download_models.py        # ~7.7 GB of models + llama.cpp
+python models/download_models.py        # ~7.7 GB of models + llama.cpp
 ```
 
 ## Issues found and fixed

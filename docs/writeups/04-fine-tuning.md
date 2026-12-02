@@ -8,16 +8,16 @@ Teach the smallest model to cite every sentence, refuse hard negatives, answer p
 |---|---|
 | Base model | `Qwen/Qwen3.5-0.8B` (Hugging Face, bf16) |
 | Method | LoRA, r=16, alpha=32, dropout 0.05, all linear layers (10.8M trainable of 763M, 1.4%) |
-| Data | `data/train.jsonl` (1,579) / `data/val.jsonl` (87), prompt `v1` (0 examples) |
+| Data | `train/data/train.jsonl` (1,579) / `train/data/val.jsonl` (87), prompt `v1` (0 examples) |
 | Template | the model's own chat template, thinking off; **loss on answer tokens only** |
 | Optimiser | lr 2e-4, cosine schedule, 5% warmup, 3 epochs, batch 1 × 16 gradient accumulation, bf16 |
 | Hardware | RTX 4070 Laptop (8 GB), WSL2 |
 | Software | torch 2.11 + CUDA 12.8, transformers 5.24, peft 0.22, flash-linear-attention 0.6 |
 
 ```bash
-training/.venv/bin/python training/finetune.py --name qwen35-08b-ft-v1 --epochs 3 --grad-checkpointing
-training/.venv/bin/python training/export.py --run qwen35-08b-ft-v1 --quants Q4_K_M Q8_0
-python eval/run_eval.py --run test-v2-ft --gpu --testset eval/data/test_v2.jsonl --normalize-refusal \
+.venv-train/bin/python train/scripts/finetune.py --name qwen35-08b-ft-v1 --epochs 3 --grad-checkpointing
+.venv-train/bin/python train/scripts/export.py --run qwen35-08b-ft-v1 --quants Q4_K_M Q8_0
+python eval/scripts/run_eval.py --run test-v2-ft --gpu --testset eval/data/test_v2.jsonl --normalize-refusal \
     --models qwen35-08b-ft-v1-q4_k_m
 ```
 
