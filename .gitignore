@@ -36,3 +36,6 @@ train/runs/*.log
 # Evaluation: llama-server logs are large and reproducible
 eval/results/**/server.log
 eval/results/prompt-cost/*.log
+
+# Claude Code local settings (keep off GitHub)
+.claude/
