@@ -543,3 +543,4 @@ Historical entries above still use the old paths.
 
 **2. Weights deleted:** `train/runs/*/pruned` and `*/merged` (45 GB), so `train/runs/` is now 537 MB. Every healed or fine-tuned run's GGUF is in `models/gguf/`. The unhealed prunes (33%, 50%, 2B block) can be regenerated with `train/scripts/prune.py` from the saved `layer_scores.json`. LoRA adapters are kept, so merged weights can be rebuilt by merging an adapter into its base.
 - **Done (2026-12-02 03:13):** the user ran `git gc`. `.git` went from 37 GB to **51 MB**, and the project folder from 103 GB to **28 GB**.
+- **2026-12-02 03:34**: removed `.claude/` from all git history (commits from `93d2ce3` onward rewritten) and force-pushed `restructure` and `fewshot-and-dataset`. `.claude/` is now in `.gitignore` and stays local only.
