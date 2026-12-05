@@ -44,7 +44,7 @@ def link_citations(answer, passages):
     def replace(match):
         n = int(match.group(1))
         if 1 <= n <= len(passages):
-            return f"[[{n}]]({passages[n - 1]['url']})"
+            return f"[[{passages[n - 1]['source_id']}]]({passages[n - 1]['url']})"
         return match.group(0)
     return re.sub(r"\[(\d+)\]", replace, answer)
 
